@@ -10,6 +10,9 @@ const block = s => s.trim().split('\n').filter(Boolean).map(line => {
   return cells;
 });
 export const catalog = [
+  ["Ara mateix penso en…","Ahora mismo pienso en…","Currently thinking…","En ce moment, je pense à…"],
+  ["Llegeix-ho a Bluesky","Léelo en Bluesky","Read on Bluesky","Lire sur Bluesky"],
+  ["Segueix-me a Bluesky","Sígueme en Bluesky","Follow me on Bluesky","Suivez-moi sur Bluesky"],
   ...questionarTranslations,
   ...relatInvisibleTranslations,
   ...miradesTranslations,

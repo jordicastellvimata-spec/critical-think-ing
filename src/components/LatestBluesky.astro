@@ -1,0 +1,84 @@
+---
+import { profile } from '../data/site';
+---
+<aside class="bluesky-note" data-bluesky-note data-profile={profile.bluesky}>
+  <div class="container">
+    <div class="bluesky-inner">
+      <div class="bluesky-heading">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 11.5C9.8 7.6 5.6 4 3.8 4.6 2.3 5 2.3 9.5 3.5 11.2c1.1 1.6 3.5 1.9 6.1 1.9-2.4.5-4.4 2.2-3.9 4.1.5 1.9 2.8 2.2 4.5.8 1.4-1.2 2.3-3.2 3-5.1.7 1.9 1.6 3.9 3 5.1 1.7 1.4 4 1.1 4.5-.8.5-1.9-1.5-3.6-3.9-4.1 2.6 0 5-.3 6.1-1.9 1.2-1.7 1.2-6.2-.3-6.6-1.8-.6-6 3-8.2 6.9Z"/></svg>
+        <h2>Ara mateix penso en…</h2>
+      </div>
+      <p class="bluesky-text" data-post-text hidden dir="auto"></p>
+      <div class="bluesky-meta">
+        <time data-post-date hidden></time>
+        <a data-profile-link href={profile.bluesky} target="_blank" rel="noopener noreferrer">Segueix-me a Bluesky <span aria-hidden="true">↗</span></a>
+        <a data-post-link href={profile.bluesky} target="_blank" rel="noopener noreferrer" hidden>Llegeix-ho a Bluesky <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<script>
+  async function loadBluesky(note: HTMLElement) {
+    const profileUrl = note.dataset.profile;
+    if (!profileUrl) return;
+    const actor = new URL(profileUrl).pathname.split('/').filter(Boolean).pop();
+    if (!actor) return;
+    const url = new URL('https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed');
+    url.search = new URLSearchParams({actor, filter:'posts_no_replies', limit:'30', includePins:'false'}).toString();
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => controller.abort(), 6500);
+    try {
+      const response = await fetch(url, {signal:controller.signal, credentials:'omit', referrerPolicy:'no-referrer'});
+      if (!response.ok) return;
+      const data = await response.json();
+      const entries = Array.isArray(data.feed) ? data.feed : [];
+      const posts = entries.filter((item: any) =>
+        !item.reason && !item.reply && !item.post?.record?.reply &&
+        item.post?.author?.handle?.toLowerCase() === actor.toLowerCase() &&
+        typeof item.post?.record?.text === 'string' &&
+        typeof item.post?.uri === 'string' &&
+        Number.isFinite(Date.parse(item.post.record.createdAt))
+      ).map((item: any) => item.post);
+      posts.sort((a: any,b: any) => Date.parse(b.record.createdAt) - Date.parse(a.record.createdAt));
+      const post = posts[0];
+      if (!post) return;
+      const id = post.uri.split('/').pop();
+      if (!id || !/^[a-zA-Z0-9._~:-]+$/.test(id)) return;
+      const text = note.querySelector<HTMLElement>('[data-post-text]');
+      const date = note.querySelector<HTMLTimeElement>('[data-post-date]');
+      const link = note.querySelector<HTMLAnchorElement>('[data-post-link]');
+      const fallback = note.querySelector<HTMLAnchorElement>('[data-profile-link]');
+      if (!text || !date || !link || !fallback) return;
+      const body = post.record.text.trim();
+      if (body) { text.textContent = body; text.hidden = false; }
+      const published = new Date(post.record.createdAt);
+      date.dateTime = published.toISOString();
+      date.textContent = new Intl.DateTimeFormat(document.documentElement.lang || 'ca', {day:'numeric',month:'short',year:'numeric'}).format(published);
+      date.hidden = false;
+      link.href = profileUrl.replace(/\/$/,'') + '/post/' + encodeURIComponent(id);
+      link.hidden = false;
+      fallback.hidden = true;
+    } catch {
+      // Keep the ordinary profile link available if the public service is unavailable.
+    } finally {
+      window.clearTimeout(timer);
+    }
+  }
+  document.querySelectorAll<HTMLElement>('[data-bluesky-note]').forEach(note => { void loadBluesky(note); });
+</script>
+
+<style>
+  .bluesky-note{padding:22px 0 12px;background:var(--paper);color:var(--ink)}
+  .bluesky-inner{max-width:850px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 24px;padding:13px 18px;border-left:2px solid var(--cyan);background:var(--white);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .bluesky-heading{display:flex;align-items:center;gap:8px;color:var(--cyan);min-width:0}
+  .bluesky-heading svg{flex:none}
+  .bluesky-heading h2{font:750 13px/1.4 'Manrope',sans-serif;margin:0}
+  .bluesky-text{grid-column:1/-1;margin:0;color:var(--ink);font:400 14px/1.55 'DM Sans',sans-serif;white-space:pre-line;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .bluesky-meta{grid-column:2;grid-row:1;display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;justify-content:flex-end;font:650 11px/1.4 'DM Sans',sans-serif;color:var(--muted)}
+  .bluesky-meta a{color:var(--cyan);text-underline-offset:3px}
+  .bluesky-meta a:hover{color:var(--red);text-decoration:underline}
+  .bluesky-meta a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+  [hidden]{display:none!important}
+  @media(max-width:600px){.bluesky-note{padding:14px 0 6px}.bluesky-inner{grid-template-columns:1fr;padding:11px 13px;gap:7px}.bluesky-text{-webkit-line-clamp:4}.bluesky-meta{grid-column:1;grid-row:auto;justify-content:space-between}.bluesky-heading h2{font-size:12px}}
+</style>

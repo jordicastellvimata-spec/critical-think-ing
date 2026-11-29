@@ -17,6 +17,7 @@ import CriticalReadingCards from '../components/CriticalReadingCards.astro';
 import ThinkingCloud from '../components/ThinkingCloud.astro';
 import Brain3DIcon from '../components/Brain3DIcon.astro';
 import HeroSocialLinks from '../components/HeroSocialLinks.astro';
+import LatestBluesky from '../components/LatestBluesky.astro';
 import { criticalLiteracyDimensions, criticalLiteracyCitation } from '../data/criticalLiteracyDimensions';
 import {profile, themes, publications, researchProjects, otherInitiatives, jornades2027} from '../data/site';
 const root=import.meta.env.BASE_URL.replace(/\/$/,'');
@@ -44,6 +45,8 @@ const to=(s='')=>root+'/'+s.replace(/^\//,'');
 
 
 
+
+<LatestBluesky />
 
 <section class="section topics-section" id="recerca">
     <div class="container">
