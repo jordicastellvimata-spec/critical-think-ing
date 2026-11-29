@@ -5,6 +5,7 @@ const links = [
   {label:'ResearchGate',short:'ResearchGate',url:profile.researchgate,letter:'RG'},
   {label:'ORCID',short:'ORCID',url:profile.orcid,letter:'iD'},
   {label:'Bluesky',short:'Bluesky',url:profile.bluesky,path:'M12 11.5C9.8 7.6 5.6 4 3.8 4.6 2.3 5 2.3 9.5 3.5 11.2c1.1 1.6 3.5 1.9 6.1 1.9-2.4.5-4.4 2.2-3.9 4.1.5 1.9 2.8 2.2 4.5.8 1.4-1.2 2.3-3.2 3-5.1.7 1.9 1.6 3.9 3 5.1 1.7 1.4 4 1.1 4.5-.8.5-1.9-1.5-3.6-3.9-4.1 2.6 0 5-.3 6.1-1.9 1.2-1.7 1.2-6.2-.3-6.6-1.8-.6-6 3-8.2 6.9Z',fill:true},
+  {label:'LinkedIn',short:'LinkedIn',url:profile.linkedin,path:'M5.2 8.4H8.4V19H5.2V8.4ZM6.8 4a1.85 1.85 0 1 1 0 3.7 1.85 1.85 0 0 1 0-3.7ZM10.7 8.4h3.1v1.45h.05c.43-.82 1.49-1.69 3.07-1.69 3.28 0 3.88 2.16 3.88 4.97V19h-3.25v-5.2c0-1.24-.02-2.83-1.73-2.83-1.73 0-2 1.35-2 2.74V19h-3.12V8.4Z',fill:true},
   {label:'Perfil UAB',short:'UAB',url:profile.uab,path:'m3 9 9-5.3L21 9H3Zm2.5 2v7M10 11v7m4-7v7m4.5-7v7M3 20h18',icon:'svg'},
   {label:'GREDICS',short:'GREDICS',url:profile.gredicsProfile,path:'m12 3 7.8 4.5v9L12 21l-7.8-4.5v-9L12 3ZM4.2 7.5l15.6 9M19.8 7.5l-15.6 9M12 3v18',icon:'svg'}
 ];
@@ -32,7 +33,7 @@ const links = [
 .social-link:hover .social-icon,.social-link:focus-visible .social-icon{color:var(--white);background:var(--cyan);border-color:var(--cyan);transform:translateY(-3px)}
 .social-link:hover .social-label,.social-link:focus-visible .social-label{color:var(--red)}
 .social-link:focus-visible{outline:2px solid var(--red);outline-offset:5px;border-radius:4px}
-@media(max-width:760px){.hero-socials{margin-top:20px;gap:8px;flex-wrap:nowrap;max-width:100%}.social-link{min-width:0;flex:0 0 39px;gap:0}.social-icon{width:39px;height:39px}.social-icon svg{width:20px;height:20px}.social-label{display:none}}
+@media(max-width:760px){.hero-socials{margin-top:20px;gap:8px;flex-wrap:wrap;max-width:100%}.social-link{min-width:0;flex:0 0 39px;gap:0}.social-icon{width:39px;height:39px}.social-icon svg{width:20px;height:20px}.social-label{display:none}}
 @media(max-width:370px){.hero-socials{gap:7px}.social-link{flex-basis:37px}.social-icon{width:37px;height:37px}}
 @media(prefers-reduced-motion:reduce){.social-icon{transition:none}.social-link:hover .social-icon{transform:none}}
 </style>

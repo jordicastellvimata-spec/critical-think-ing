@@ -25,7 +25,7 @@ const academicSchema = {
       jobTitle: 'Professor universitari i investigador en didàctica de les ciències socials',
       worksFor: { '@type': 'CollegeOrUniversity', name: 'Universitat Autònoma de Barcelona', url: 'https://www.uab.cat/' },
       knowsAbout: ['Didàctica de les ciències socials','Pensament crític','Educació democràtica','Discursos d’odi i contrarelats','Ciutadania crítica'],
-      sameAs: [profile.uab, profile.orcid, profile.scholar, profile.researchgate, profile.gredicsProfile, profile.bluesky]
+      sameAs: [profile.uab, profile.orcid, profile.scholar, profile.researchgate, profile.gredicsProfile, profile.bluesky, profile.linkedin]
     }
   ]
 };
@@ -110,7 +110,7 @@ const nav = [
           <a href={url('sobre-mi/')}>Sobre mi</a>
         </nav>
       </div>
-      <div class="footer-links" aria-label="Perfils acadèmics i xarxes"><a href={profile.uab} target="_blank" rel="noopener noreferrer">Perfil UAB ↗</a><a href={profile.scholar} target="_blank" rel="noopener noreferrer">Google Scholar ↗</a><a href={profile.researchgate} target="_blank" rel="noopener noreferrer">ResearchGate ↗</a><a href={profile.bluesky} target="_blank" rel="noopener noreferrer">Bluesky ↗</a><a href={profile.orcid} target="_blank" rel="noopener noreferrer">ORCID ↗</a><a href={profile.gredics} target="_blank" rel="noopener noreferrer">GREDICS ↗</a></div>
+      <div class="footer-links" aria-label="Perfils acadèmics i xarxes"><a href={profile.uab} target="_blank" rel="noopener noreferrer">Perfil UAB ↗</a><a href={profile.scholar} target="_blank" rel="noopener noreferrer">Google Scholar ↗</a><a href={profile.researchgate} target="_blank" rel="noopener noreferrer">ResearchGate ↗</a><a href={profile.bluesky} target="_blank" rel="noopener noreferrer">Bluesky ↗</a><a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href={profile.orcid} target="_blank" rel="noopener noreferrer">ORCID ↗</a><a href={profile.gredics} target="_blank" rel="noopener noreferrer">GREDICS ↗</a></div>
       <div class="footer-email"><span>CONTACTE ACADÈMIC</span><a href={'mailto:'+profile.email}>{profile.email} ↗</a><small>© {new Date().getFullYear()} Jordi Castellví Mata</small></div>
     </div>
   </footer>

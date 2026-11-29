@@ -12,6 +12,7 @@ export const profile = {
   collection: 'https://link.springer.com/collections/gjgidhehji',
   researchgate: 'https://www.researchgate.net/profile/Jordi-Castellvi-Mata',
   bluesky: 'https://bsky.app/profile/jcastellvi.bsky.social',
+  linkedin: 'https://www.linkedin.com/in/jordi-castellvi-mata/',
 };
 
 export const themes = [

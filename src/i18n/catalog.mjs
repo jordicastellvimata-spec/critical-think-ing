@@ -326,6 +326,7 @@ Portal de Recerca UAB|||Portal de Investigación UAB|||UAB Research Portal|||Por
 Recerca i projectes|||Investigación y proyectos|||Research and projects|||Recherche et projets
 Publicacions i citacions|||Publicaciones y citas|||Publications and citations|||Publications et citations
 Xarxa de recerca|||Red de investigación|||Research network|||Réseau de recherche
+Xarxa professional|||Red profesional|||Professional network|||Réseau professionnel
 Divulgació i conversa|||Divulgación y conversación|||Outreach and conversation|||Vulgarisation et échanges
 Identificador acadèmic|||Identificador académico|||Researcher identifier|||Identifiant de chercheur
 Grup de recerca|||Grupo de investigación|||Research group|||Groupe de recherche
@@ -567,7 +568,7 @@ export const exactOriginals = [
   'Intermón Oxfam · 2006', '978-84-8452-382-6',
   'HISTÒRIA', 'DE L’ALTRE', 'ISRAEL · PALESTINA', 'UN CONFLICTE, DUES MIRADES',
   'Jordi Castellví Mata','critical-think.ing','GREDICS','Red14','UAB','ORCID','ResearchGate',
-  'Bluesky','Google Scholar','Barcanova.','Jesuïtes Educació.','Discover','Education',
+  'Bluesky','LinkedIn','LinkedIn ↗','Google Scholar','Barcanova.','Jesuïtes Educació.','Discover','Education',
   'La formación del pensamiento crítico en la era digital','Enseñanza de las Ciencias Sociales',
   'Curso de educación financiera para profesorado de Primaria',
   'MICIU','AEI','UE','FEDER, UE','coursera','Amazon','ISBN','2027 · UAB',
