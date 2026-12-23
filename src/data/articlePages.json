@@ -1,0 +1,1092 @@
+{
+  "10.3390/socsci15110764": {
+    "slug": "written-rebuttals-selective-practice-a-toulmin-based-dialogic-intervention-with-chinese-university-students",
+    "doi": "10.3390/socsci15110764",
+    "title": "Written rebuttals, selective practice: A Toulmin-based dialogic intervention with Chinese university students",
+    "titleLang": "en",
+    "authors": "Xiyuan Chen, Antoni Santisteban-Fernández, Gustavo A. González-Valencia, Jordi Castellví Mata",
+    "venue": "Social Sciences",
+    "year": "2026",
+    "volume": "15",
+    "issue": "11",
+    "pages": null,
+    "articleNumber": "764",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseLabel": "CC BY 4.0",
+    "source": "https://www.mdpi.com/2076-0760/15/11/764",
+    "kind": "abstract",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "L’ensenyament de l’argumentació s’ha associat a millores estructurals en els textos de l’alumnat, però s’ha prestat menys atenció a si els estudiants traslladen aquestes habilitats a la vida pública, especialment en l’educació superior xinesa. L’estudi va utilitzar un disseny d’intervenció de mètodes mixtos amb un únic grup per examinar els canvis estructurals en l’argumentació escrita i com els participants descrivien la seva pràctica argumentativa durant una intervenció dialògica de cinc sessions basada en Toulmin en una universitat xinesa. Vint participants autoseleccionats d’una cohort de 246 van escriure assajos argumentatius abans i després de la intervenció i van participar en entrevistes semiestructurades. Els assajos es van avaluar amb una escala de cinc nivells de complexitat estructural i les entrevistes es van analitzar mitjançant una anàlisi temàtica reflexiva. La complexitat estructural va augmentar del pretest al posttest (p = 0,005, r = 0,63) i el nombre d’assajos amb almenys una refutació va passar de 8 a 15 de 20. A les entrevistes, els participants van definir l’objectiu de l’argumentació com arribar a un acord, en lloc de guanyar. Van descriure un ús selectiu dels elements de Toulmin, principalment en la negociació quotidiana i la presa de decisions personals, i diversos van considerar que els espais en línia no eren adequats per argumentar. Tot i que els assajos van adquirir més estructura, els participants van manifestar que argumentaven en un ventall reduït de situacions. L’ensenyament de l’argumentació hauria d’abordar també quan i per què l’alumnat decideix argumentar.",
+        "keywords": [
+          "escriptura argumentativa",
+          "estudiants universitaris xinesos",
+          "educació cívica",
+          "intervenció dialògica",
+          "disseny d’intervenció amb mètodes mixtos",
+          "complexitat estructural",
+          "model de Toulmin"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "La enseñanza de la argumentación se ha asociado a mejoras estructurales en los textos del alumnado, pero se ha prestado menos atención a si los estudiantes trasladan estas habilidades a la vida pública, especialmente en la educación superior china. El estudio utilizó un diseño de intervención de métodos mixtos con un único grupo para examinar los cambios estructurales en la argumentación escrita y cómo los participantes describían su práctica argumentativa durante una intervención dialógica de cinco sesiones basada en Toulmin en una universidad china. Veinte participantes autoseleccionados de una cohorte de 246 redactaron ensayos argumentativos antes y después de la intervención y participaron en entrevistas semiestructuradas. Los ensayos se evaluaron con una escala de cinco niveles de complejidad estructural y las entrevistas se analizaron mediante análisis temático reflexivo. La complejidad estructural aumentó del pretest al postest (p = 0,005, r = 0,63) y el número de ensayos con al menos una refutación pasó de 8 a 15 de 20. En las entrevistas, los participantes consideraron que el propósito de argumentar era alcanzar acuerdos y no ganar. Describieron un uso selectivo de los elementos de Toulmin, principalmente en negociaciones cotidianas y decisiones personales, y varios consideraron los espacios en línea poco adecuados para argumentar. Aunque los ensayos ganaron estructura, los participantes afirmaron argumentar en un abanico reducido de situaciones. Por tanto, la enseñanza de la argumentación también debería abordar cuándo y por qué el alumnado decide argumentar.",
+        "keywords": [
+          "escritura argumentativa",
+          "estudiantes universitarios chinos",
+          "educación cívica",
+          "intervención dialógica",
+          "diseño de intervención de métodos mixtos",
+          "complejidad estructural",
+          "modelo de Toulmin"
+        ],
+        "original": false
+      },
+      "en": {
+        "abstract": "Argumentation instruction has been associated with structural improvements in students’ writing, but whether students carry these skills into public life has received less attention, particularly in Chinese higher education. This study used a single-group mixed methods intervention design to examine what structural changes occurred in written argumentation and how participants described their argumentative practice during a five-session Toulmin-based dialogic intervention at a Chinese university. Twenty self-selected participants from a cohort of 246 wrote pre- and post-intervention argumentative essays and took part in semi-structured interviews. Essays were rated on a five-level structural complexity scale, and interviews were analysed through reflexive thematic analysis. Structural complexity increased from pre-test to post-test (p = 0.005, r = 0.63), and the number of essays containing at least one rebuttal rose from 8 to 15 of 20. In interviews, participants framed the purpose of argumentation as reaching agreement rather than winning. They described using the Toulmin elements selectively, mainly in everyday negotiation and personal decision-making, and several saw online spaces as unsuitable for argument. Although the essays became more structured, participants reported arguing in only a narrow range of situations. Argumentation instruction should therefore also address when and why students choose to argue.",
+        "keywords": [
+          "argumentative writing",
+          "Chinese university students",
+          "civic education",
+          "dialogic intervention",
+          "mixed methods intervention design",
+          "structural complexity",
+          "Toulmin model"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "L’enseignement de l’argumentation a été associé à des améliorations structurelles des écrits des étudiants, mais le transfert de ces compétences vers la vie publique a reçu moins d’attention, notamment dans l’enseignement supérieur chinois. Cette étude repose sur une intervention à groupe unique et à méthodes mixtes visant à examiner les évolutions structurelles de l’argumentation écrite et la manière dont les participants décrivent leurs pratiques au cours d’une intervention dialogique de cinq séances fondée sur le modèle de Toulmin dans une université chinoise. Vingt volontaires issus d’une cohorte de 246 étudiants ont rédigé des textes argumentatifs avant et après l’intervention et participé à des entretiens semi-directifs. Les textes ont été évalués selon une échelle de complexité structurelle à cinq niveaux et les entretiens ont fait l’objet d’une analyse thématique réflexive. La complexité structurelle a augmenté entre le prétest et le post-test (p = 0,005, r = 0,63), et le nombre de textes contenant au moins une réfutation est passé de 8 à 15 sur 20. Dans les entretiens, les participants ont présenté l’argumentation comme un moyen de parvenir à un accord plutôt que de gagner. Ils ont décrit un usage sélectif des éléments de Toulmin, principalement dans les négociations quotidiennes et les décisions personnelles, et plusieurs ont jugé les espaces en ligne inadaptés à l’argumentation. Malgré l’amélioration de la structure des textes, ils ont déclaré argumenter dans un éventail restreint de situations. L’enseignement de l’argumentation devrait donc aussi aborder quand et pourquoi les étudiants choisissent d’argumenter.",
+        "keywords": [
+          "écriture argumentative",
+          "étudiants universitaires chinois",
+          "éducation civique",
+          "intervention dialogique",
+          "plan d’intervention à méthodes mixtes",
+          "complexité structurelle",
+          "modèle de Toulmin"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.3389/feduc.2026.1802062": {
+    "slug": "secondary-school-students-facing-and-confronting-hate-speech-in-digital-media",
+    "doi": "10.3389/feduc.2026.1802062",
+    "title": "Secondary school students facing and confronting hate speech in digital media",
+    "titleLang": "en",
+    "authors": "Jordi Castellví, Marina Casadellà, Mariona Massip Sabater, Antoni Santisteban",
+    "venue": "Frontiers in Education",
+    "year": "2026",
+    "volume": "11",
+    "issue": null,
+    "pages": null,
+    "articleNumber": "1802062",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseLabel": "CC BY 4.0",
+    "source": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2026.1802062/full",
+    "kind": "abstract",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "Aquest estudi examina la capacitat de l’alumnat d’educació secundària de la província de Barcelona per identificar i contrarestar els discursos d’odi als mitjans digitals. A partir de l’anàlisi de les respostes de 254 estudiants a una publicació en línia que contenia discursos d’odi, la recerca avalua la seva comprensió i la capacitat de construir contrarelats. Els resultats revelen que, tot i que molts estudiants poden reconèixer els discursos d’odi, un nombre preocupant no ho aconsegueix, i alguns fins i tot els reprodueixen. A més, només la meitat dels participants van aconseguir crear contrarelats, sovint de caràcter simplista. Aquests resultats subratllen la necessitat d’un enfocament educatiu que fomenti el pensament crític, la inclusió i la justícia social, i que capaciti l’alumnat per participar activament en els debats i comprendre més profundament les complexitats dels problemes socials i controvertits relacionats amb els discursos d’odi. Mitjançant una educació inclusiva que afavoreixi la convivència democràtica, l’alumnat pot estar més ben preparat per analitzar i interpretar críticament els discursos d’odi als mitjans digitals i desenvolupar contrarelats eficaços.",
+        "keywords": [
+          "Barcelona",
+          "alumnat",
+          "emocions",
+          "pensament crític",
+          "mitjans digitals",
+          "discursos d’odi",
+          "educació secundària",
+          "contrarelats"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "Este estudio examina la capacidad del alumnado de educación secundaria de la provincia de Barcelona para identificar y contrarrestar los discursos de odio en los medios digitales. A partir del análisis de las respuestas de 254 estudiantes a una publicación en línea que contenía discursos de odio, la investigación evalúa su comprensión y su capacidad para construir contrarrelatos. Los resultados revelan que, aunque muchos estudiantes pueden reconocer los discursos de odio, un número preocupante no lo consigue, y algunos incluso los reproducen. Además, solo la mitad de los participantes logró crear contrarrelatos, a menudo de carácter simplista. Estos resultados subrayan la necesidad de un enfoque educativo que fomente el pensamiento crítico, la inclusión y la justicia social, y que capacite al alumnado para participar activamente en los debates y comprender mejor las complejidades de los problemas sociales y controvertidos relacionados con los discursos de odio. Al promover una educación inclusiva que favorezca la convivencia democrática, el alumnado puede estar mejor preparado para analizar e interpretar críticamente los discursos de odio en los medios digitales y desarrollar contrarrelatos eficaces.",
+        "keywords": [
+          "Barcelona",
+          "alumnado",
+          "emociones",
+          "pensamiento crítico",
+          "medios digitales",
+          "discursos de odio",
+          "educación secundaria",
+          "contrarrelatos"
+        ],
+        "original": false
+      },
+      "en": {
+        "abstract": "This study examines the capacity of secondary school students in Barcelona province to identify and counteract hate speech in digital media. Analyzing responses from 254 students to an online publication containing hate speech, the research assesses their comprehension and ability to construct counter-narratives. The findings reveal that while many students can recognize hate speech, a concerning number fail to do so, with some even reproducing it. Furthermore, only half of the participants managed to create counter-narratives, which were often simplistic in nature. These results underscore the necessity for an educational approach that fosters critical thinking, inclusivity, and social justice, empowering students to actively participate in discussions and gain a deeper understanding of the complexities surrounding social and controversial issues related to hate speech. By promoting inclusive education that supports democratic coexistence, students can be better prepared to analyze and critically interpret hate speech in digital media and develop effective counter-narratives.",
+        "keywords": [
+          "Barcelona",
+          "students",
+          "emotions",
+          "critical thinking",
+          "digital media",
+          "hate speech",
+          "secondary school",
+          "counter-narratives"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "Cette étude examine la capacité des élèves du secondaire de la province de Barcelone à identifier et à contrer les discours de haine dans les médias numériques. À partir de l’analyse des réponses de 254 élèves à une publication en ligne contenant des discours de haine, la recherche évalue leur compréhension et leur aptitude à construire des contre-récits. Les résultats révèlent que, si de nombreux élèves savent reconnaître les discours de haine, un nombre préoccupant n’y parvient pas, certains allant même jusqu’à les reproduire. En outre, seule la moitié des participants a réussi à créer des contre-récits, souvent simplistes. Ces résultats soulignent la nécessité d’une approche éducative qui favorise la pensée critique, l’inclusion et la justice sociale, et qui permette aux élèves de participer activement aux débats et de mieux comprendre la complexité des questions sociales et controversées liées aux discours de haine. Une éducation inclusive favorisant la coexistence démocratique peut mieux préparer les élèves à analyser et à interpréter de manière critique les discours de haine dans les médias numériques et à élaborer des contre-récits efficaces.",
+        "keywords": [
+          "Barcelone",
+          "élèves",
+          "émotions",
+          "pensée critique",
+          "médias numériques",
+          "discours de haine",
+          "enseignement secondaire",
+          "contre-récits"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.17811/rifie.23745": {
+    "slug": "la-didactica-de-las-ciencias-sociales-ante-los-discursos-hegemonicos-analisis-en-educacion-primaria-obligatoria-desde-el-marco-digcompedu",
+    "doi": "10.17811/rifie.23745",
+    "title": "La didáctica de las ciencias sociales ante los discursos hegemónicos. Análisis en educación primaria obligatoria desde el marco DigCompEdu",
+    "titleLang": "es",
+    "authors": "Beatriz Andreu-Mediero, Jordi Castellví Mata, María del Consuelo Díez-Bedmar",
+    "venue": "Aula Abierta",
+    "year": "2026",
+    "volume": "55",
+    "issue": "3",
+    "pages": "303–316",
+    "articleNumber": null,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "licenseLabel": "CC BY-NC-ND 4.0",
+    "source": "https://reunido.uniovi.es/index.php/AA/article/view/23745",
+    "editorialLocales": [
+      "ca",
+      "fr"
+    ],
+    "originalAbstract": "El desarrollo de las competencias digitales discentes en educación primaria con la finalidad de preparar al alumnado para tomar decisiones en la sociedad digital actual, repleta de discursos hegemónicos, debe conllevar el desarrollo y la aplicación del pensamiento crítico. Se presenta una investigación, de corte cualitativo, fundamentada en un análisis de contenido dirigido, con una muestra de 1725 estudiantes de escuelas de España en los tres ciclos de educación primaria. Se analiza la actividad final de un cuestionario, cuyo objetivo era conocer la capacidad del alumnado para afrontar un tema controvertido en torno a la producción y al consumo del chocolate. En esta actividad, el alumnado construye un relato propio mediante texto y dibujo sobre la temática trabajada, simulando la producción de un vídeo de YouTube. Los resultados se evalúan mediante una adaptación de gradación competencial elaborada a partir del marco DigCompEdu. Los hallazgos revelan que el alumnado reproduce, mayoritariamente, discursos hegemónicos y narrativas ya elaboradas. Se evidencia un nivel de literacidad crítica digital muy bajo y la importancia de trabajar estas competencias a lo largo de toda la etapa de educación primaria, especialmente a partir del segundo ciclo.",
+    "originalLang": "es",
+    "kind": "abstract",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "La recerca estudia les produccions de 1.725 alumnes de tots tres cicles de primària a Espanya per valorar la seva literacitat crítica digital davant d’una controvèrsia vinculada al consum i la producció de xocolata. Mitjançant una anàlisi qualitativa de textos i dibuixos a partir d’una adaptació de DigCompEdu, s’identifica una reproducció predominant de relats hegemònics i es defensa el treball sistemàtic d’aquestes competències, especialment des del segon cicle.",
+        "keywords": [
+          "ciències socials",
+          "competència digital",
+          "discursos hegemònics",
+          "educació primària",
+          "literacitat crítica digital"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "El desarrollo de las competencias digitales discentes en educación primaria con la finalidad de preparar al alumnado para tomar decisiones en la sociedad digital actual, repleta de discursos hegemónicos, debe conllevar el desarrollo y la aplicación del pensamiento crítico. Se presenta una investigación, de corte cualitativo, fundamentada en un análisis de contenido dirigido, con una muestra de 1725 estudiantes de escuelas de España en los tres ciclos de educación primaria. Se analiza la actividad final de un cuestionario, cuyo objetivo era conocer la capacidad del alumnado para afrontar un tema controvertido en torno a la producción y al consumo del chocolate. En esta actividad, el alumnado construye un relato propio mediante texto y dibujo sobre la temática trabajada, simulando la producción de un vídeo de YouTube. Los resultados se evalúan mediante una adaptación de gradación competencial elaborada a partir del marco DigCompEdu. Los hallazgos revelan que el alumnado reproduce, mayoritariamente, discursos hegemónicos y narrativas ya elaboradas. Se evidencia un nivel de literacidad crítica digital muy bajo y la importancia de trabajar estas competencias a lo largo de toda la etapa de educación primaria, especialmente a partir del segundo ciclo.",
+        "keywords": [
+          "Ciencias Sociales",
+          "competencia digital",
+          "discursos hegemónicos",
+          "educación primaria",
+          "literacidad crítica digital"
+        ],
+        "original": true
+      },
+      "en": {
+        "abstract": "The development of students’ digital competences in primary education classrooms, with the aim of preparing students to make informed decisions in today's digital society, saturated with hegemonic discourses, must necessarily involve the development and application of critical thinking. To demonstrate its importance, the research presented here seeks to analyse primary school students’ ability to address the controversial issue of chocolate through their own narratives. The study was conducted with a sample of 1,765 students from schools across Spain, covering all three cycles of primary education, and focuses on analysing the final activity of a previously implemented questionnaire. In this task, students created stories through drawings and written texts to share with their peers on the topic studied, which would later be presented as a YouTube video. The evaluation results, obtained using an adaptation of the DigiCompEdu framework, reveal that, in general, students tend to reproduce hegemonic discourses, displaying a very low level of critical literacy.",
+        "keywords": [
+          "Social Sciences",
+          "digital competence",
+          "hegemonic discourses",
+          "primary education",
+          "critical digital literacy"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "L’étude évalue la littératie numérique critique de 1 725 élèves des trois cycles du primaire en Espagne confrontés à une controverse sur la production et la consommation de chocolat. L’analyse qualitative de leurs textes et dessins, à partir d’une adaptation de DigCompEdu, met en évidence la reproduction fréquente de récits hégémoniques et la nécessité de travailler systématiquement ces compétences, en particulier dès le deuxième cycle.",
+        "keywords": [
+          "sciences sociales",
+          "compétence numérique",
+          "discours hégémoniques",
+          "enseignement primaire",
+          "littératie numérique critique"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.17398/2531-0968.16.152": {
+    "slug": "la-polarizacion-en-el-aula-de-educacion-primaria-analisis-del-dialogo-democratico-sobre-temas-controvertidos-polarizantes",
+    "doi": "10.17398/2531-0968.16.152",
+    "title": "La polarización en el aula de educación primaria: análisis del diálogo democrático sobre temas controvertidos polarizantes",
+    "titleLang": "es",
+    "authors": "Cristina Albella-Gallego, Jordi Castellví Mata",
+    "venue": "REIDICS. Revista de Investigación en Didáctica de las Ciencias Sociales",
+    "year": "2025",
+    "volume": null,
+    "issue": "16",
+    "pages": "152–168",
+    "articleNumber": null,
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "licenseLabel": "CC BY-NC-SA 4.0",
+    "source": "https://revista-reidics.unex.es/index.php/reidics/article/view/2448",
+    "kind": "abstract",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "En aquest estudi s’analitzen les dinàmiques de polarització i diàleg democràtic sobre qüestions controvertides a l’aula de sisè de primària. Se segueix un enfocament qualitatiu mitjançant un estudi de cas instrumental en una escola concertada de Barcelona, amb una mostra de 30 estudiants. A través de qüestionaris i una anàlisi temàtica categorial, es van identificar cinc categories de discursos sobre la igualtat de gènere, abordant controvèrsies relacionades amb el futbol escolar i professional. Els resultats mostren una polarització marcada pel gènere, amb discursos polaritzats entre posicions feministes i masclistes. Tot i que l’alumnat valora positivament el tractament d’aquestes qüestions, s’observa una visió limitada de la igualtat, que poques vegades considera l’equitat. Les emocions hi tenen un paper central i s’identifiquen tendències cap a la construcció de la imatge de l’enemic en contextos de polarització. L’estudi suggereix la necessitat de fomentar espais educatius que promoguin un diàleg democràtic que integri tant les emocions com el raonament crític.",
+        "keywords": [
+          "diàleg democràtic",
+          "educació primària",
+          "igualtat de gènere",
+          "qüestions controvertides",
+          "polarització"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "En este estudio se analizan las dinámicas de polarización y diálogo democrático sobre temas controvertidos en el aula de sexto de primaria. Se sigue un enfoque cualitativo mediante un estudio de caso instrumental en una escuela concertada de Barcelona, con una muestra de 30 estudiantes. A través de cuestionarios y análisis temático categorial, se identificaron cinco categorías de discursos sobre la igualdad de género, abordando controversias relacionadas con el fútbol escolar y profesional. Los resultados muestran una polarización marcada por el género, con discursos polarizados entre posiciones feministas y machistas. Aunque los estudiantes valoran positivamente el tratamiento de estos temas, se observa una visión limitada de la igualdad, que rara vez considera la equidad. Las emociones juegan un papel central, y se identifican tendencias hacia la construcción de la imagen del enemigo en contextos de polarización. Este estudio sugiere la necesidad de fomentar espacios educativos que promuevan un diálogo democrático que integre tanto emociones como razonamiento crítico.",
+        "keywords": [
+          "diálogo democrático",
+          "educación primaria",
+          "igualdad de género",
+          "temas controvertidos",
+          "polarización"
+        ],
+        "original": true
+      },
+      "en": {
+        "abstract": "This study examines polarization dynamics and democratic dialogue on controversial issues in sixth-grade classrooms. A qualitative approach was followed through an instrumental case study in a charter school in Barcelona, involving 30 students. Using surveys and categorical thematic analysis, five discourse categories on gender equality were identified, focusing on school and professional football controversies. Results reveal gender-driven polarization, with feminist and sexist discourses. While students positively value addressing these issues, their view of equality often lacks consideration of equity. Emotions play a crucial role, with tendencies toward constructing the enemy image in polarized contexts. The findings underscore the need for educational spaces fostering democratic dialogue integrating both emotions and critical reasoning.",
+        "keywords": [
+          "democratic dialogue",
+          "primary education",
+          "gender equality",
+          "controversial issues",
+          "polarization"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "Cette étude analyse les dynamiques de polarisation et de dialogue démocratique autour de questions controversées en classe de sixième année de primaire. Elle repose sur une démarche qualitative et une étude de cas instrumentale dans une école privée sous contrat à Barcelone, auprès de 30 élèves. Des questionnaires et une analyse thématique catégorielle ont permis d’identifier cinq catégories de discours sur l’égalité de genre, à partir de controverses liées au football scolaire et professionnel. Les résultats montrent une polarisation marquée par le genre, avec des discours opposant des positions féministes et sexistes. Bien que les élèves apprécient d’aborder ces questions, leur vision de l’égalité reste limitée et intègre rarement l’équité. Les émotions jouent un rôle central, et des tendances à construire l’image de l’ennemi apparaissent dans les contextes polarisés. L’étude souligne la nécessité de créer des espaces éducatifs promouvant un dialogue démocratique qui intègre à la fois les émotions et le raisonnement critique.",
+        "keywords": [
+          "dialogue démocratique",
+          "enseignement primaire",
+          "égalité de genre",
+          "questions controversées",
+          "polarisation"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.14288/ce.v16i4.187077": {
+    "slug": "teachers-and-students-perceptions-of-learning-decision-making-and-democratic-participation-in-school-a-case-study-in-catalonia",
+    "doi": "10.14288/ce.v16i4.187077",
+    "title": "Teachers’ and students’ perceptions of learning decision-making and democratic participation in school: A case study in Catalonia",
+    "titleLang": "en",
+    "authors": "Clara Gallart, Jordi Castellví",
+    "venue": "Critical Education",
+    "year": "2025",
+    "volume": "16",
+    "issue": "4",
+    "pages": "44–64",
+    "articleNumber": null,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseLabel": "CC BY 4.0",
+    "source": "https://ices.library.ubc.ca/index.php/criticaled/article/view/187077",
+    "kind": "abstract",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "Aquest estudi de cas investiga les percepcions del professorat i de l’alumnat sobre l’aprenentatge de la presa de decisions i la participació democràtica a la seva escola de primària. La recerca, realitzada en una escola pública de Barcelona (Catalunya), pretén caracteritzar les oportunitats i les limitacions que ofereix el centre en aquest sentit, a partir de les percepcions de 101 alumnes d’entre 6 i 8 anys i de sis dels seus docents. Seguint una metodologia qualitativa que inclou entrevistes al professorat i un dossier de recerca per a l’alumnat, la investigació revela que els estudiants perceben que participen en la presa de decisions en el seu entorn immediat, però tenen una consciència limitada de decisions més àmplies i a llarg termini. De les entrevistes s’infereix que el professorat exerceix una influència significativa en aquests processos, ja que les seves opinions i creences sobre la ciutadania i la presa de decisions semblen condicionar l’orientació que ofereixen a l’alumnat. Els resultats posen de manifest la complexitat d’aprendre a prendre decisions i participar democràticament a l’escola per fomentar una ciutadania activa, crítica i participativa.",
+        "keywords": [
+          "ciutadania",
+          "presa de decisions",
+          "participació democràtica",
+          "escola primària",
+          "educació política"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "Este estudio de caso investiga las percepciones del profesorado y del alumnado sobre el aprendizaje de la toma de decisiones y la participación democrática en su escuela de primaria. La investigación, realizada en una escuela pública de Barcelona (Cataluña), pretende caracterizar las oportunidades y limitaciones que ofrece el centro en este sentido, a partir de las percepciones de 101 alumnos de entre 6 y 8 años y de seis de sus docentes. Siguiendo una metodología cualitativa que incluye entrevistas al profesorado y un dosier de investigación para el alumnado, el estudio revela que los estudiantes perciben que participan en la toma de decisiones en su entorno inmediato, pero tienen una conciencia limitada de las decisiones más amplias y a largo plazo. De las entrevistas se infiere que el profesorado influye significativamente en estos procesos, ya que sus opiniones y creencias sobre la ciudadanía y la toma de decisiones parecen determinar la orientación que ofrece al alumnado. Los resultados ponen de manifiesto la complejidad de aprender a tomar decisiones y participar democráticamente en la escuela para fomentar una ciudadanía activa, crítica y participativa.",
+        "keywords": [
+          "ciudadanía",
+          "toma de decisiones",
+          "participación democrática",
+          "escuela primaria",
+          "educación política"
+        ],
+        "original": false
+      },
+      "en": {
+        "abstract": "This case study investigates the perceptions of teachers and students about learning decision-making and democratic participation in their primary education school. This research, conducted at a public school in Barcelona (Catalonia), aims to characterize the opportunities and limitations the studied school provides in this regard, based on the perceptions of 101 students aged 6 to 8 and six of their teachers. Following a qualitative methodology, which included interviews with teachers and a research dossier for the students, the investigation reveals that students perceive that they engage in decision-making within their immediate environment, but show limited awareness of broader, long-term decisions. As inferred from the interviews, teachers appear to significantly influence these processes, since their opinions and beliefs about citizenship and decision-making seem to shape the guidance they provide to students. The findings point out the complexities of learning decision-making and democratic participation in school to foster an active, critical and participative citizenship.",
+        "keywords": [
+          "citizenship",
+          "decision-making",
+          "democratic participation",
+          "elementary school",
+          "political education"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "Cette étude de cas examine les perceptions des enseignants et des élèves concernant l’apprentissage de la prise de décision et de la participation démocratique dans leur école primaire. Menée dans une école publique de Barcelone (Catalogne), elle vise à caractériser les possibilités et les limites offertes par l’établissement à partir des perceptions de 101 élèves âgés de 6 à 8 ans et de six de leurs enseignants. Suivant une méthodologie qualitative, comprenant des entretiens avec les enseignants et un dossier de recherche destiné aux élèves, l’étude révèle que ceux-ci estiment participer aux décisions dans leur environnement immédiat, mais ont une conscience limitée des décisions de portée plus large et à long terme. Les entretiens permettent de constater que les enseignants semblent exercer une influence importante sur ces processus, leurs opinions et croyances concernant la citoyenneté et la prise de décision orientant l’accompagnement proposé aux élèves. Les résultats soulignent la complexité de l’apprentissage de la prise de décision et de la participation démocratique à l’école en vue de former une citoyenneté active, critique et participative.",
+        "keywords": [
+          "citoyenneté",
+          "prise de décision",
+          "participation démocratique",
+          "école primaire",
+          "éducation politique"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.1080/03057925.2023.2170167": {
+    "slug": "national-curricula-and-citizenship-education-in-populist-times-the-cases-of-brazil-and-spain",
+    "doi": "10.1080/03057925.2023.2170167",
+    "title": "National curricula and citizenship education in populist times. The cases of Brazil and Spain",
+    "titleLang": "en",
+    "authors": "Marta Estellés, Amurabi Oliveira, Jordi Castellví",
+    "venue": "Compare: A Journal of Comparative and International Education",
+    "year": "2024",
+    "volume": "54",
+    "issue": "6",
+    "pages": "1002–1020",
+    "articleNumber": null,
+    "license": null,
+    "licenseLabel": null,
+    "source": "https://doi.org/10.1080/03057925.2023.2170167",
+    "kind": "summary",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "L’article proposa un marc comparatiu per analitzar com els currículums de Brasil i Espanya poden contribuir a l’educació per a una ciutadania crítica en contextos de populisme autoritari. Examina les oportunitats i els límits dels objectius i continguts curriculars per abordar la polarització política i l’exaltació de les identitats nacionals, en un context de creixent preocupació democràtica.",
+        "keywords": [
+          "populisme autoritari",
+          "Brasil",
+          "Espanya",
+          "educació per a una ciutadania crítica",
+          "currículums nacionals"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "El artículo propone un marco comparativo para analizar cómo los currículos de Brasil y España pueden contribuir a la educación para una ciudadanía crítica en contextos de populismo autoritario. Examina las oportunidades y limitaciones de los objetivos y contenidos curriculares para abordar la polarización política y la exaltación de las identidades nacionales, en un contexto de creciente preocupación democrática.",
+        "keywords": [
+          "populismo autoritario",
+          "Brasil",
+          "España",
+          "educación para una ciudadanía crítica",
+          "currículos nacionales"
+        ],
+        "original": false
+      },
+      "en": {
+        "abstract": "The article proposes a comparative framework for analysing how the curricula of Brazil and Spain can contribute to critical citizenship education in contexts of authoritarian populism. It examines the opportunities and limitations of curricular objectives and content for addressing political polarisation and the exaltation of national identities, amid growing democratic concerns.",
+        "keywords": [
+          "Authoritarian populism",
+          "Brazil",
+          "Spain",
+          "critical citizenship education",
+          "national curricula"
+        ],
+        "original": false
+      },
+      "fr": {
+        "abstract": "L’article propose un cadre comparatif pour analyser la contribution possible des programmes scolaires du Brésil et de l’Espagne à l’éducation à une citoyenneté critique dans des contextes de populisme autoritaire. Il examine les possibilités et les limites des objectifs et contenus des programmes pour aborder la polarisation politique et l’exaltation des identités nationales, dans un contexte de préoccupations démocratiques croissantes.",
+        "keywords": [
+          "populisme autoritaire",
+          "Brésil",
+          "Espagne",
+          "éducation à la citoyenneté critique",
+          "programmes scolaires nationaux"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.3390/higheredu3040062": {
+    "slug": "epistemological-obstacles-to-social-studies-education",
+    "doi": "10.3390/higheredu3040062",
+    "title": "Epistemological obstacles to social studies education",
+    "titleLang": "en",
+    "authors": "Jordi Castellví",
+    "venue": "Trends in Higher Education",
+    "year": "2024",
+    "volume": "3",
+    "issue": "4",
+    "pages": "1072–1080",
+    "articleNumber": null,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseLabel": "CC BY 4.0",
+    "source": "https://www.mdpi.com/2813-4346/3/4/62",
+    "kind": "abstract",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "Aquest article explora el paper de les pràctiques discursives i els obstacles epistemològics en la configuració del coneixement educatiu i les dinàmiques de poder a les escoles. A partir de la pedagogia crítica i les aportacions de McLaren, Foucault, Gramsci i Bachelard, examina com les escoles són espais on es reprodueixen o es resisteixen els discursos hegemònics. Els discursos, entesos com a pràctiques socials integrades que inclouen llenguatge, accions, creences i valors, influeixen profundament en la construcció de les representacions socials del món de l’alumnat. L’article destaca la necessitat que els educadors qüestionin les teories curriculars tradicionals que prioritzen un coneixement tècnic sovint presentat com a neutral, però que oculta relacions de poder subjacents. Mitjançant l’anàlisi dels obstacles epistemològics de Bachelard, com la simplificació, la generalització i la despersonalització, l’article aborda com aquestes barreres dificulten que l’alumnat s’aproximi críticament a fenòmens socials complexos. Es proposa la multiperspectiva com a enfocament educatiu clau per fomentar el pensament crític i capacitar l’alumnat per qüestionar les injustícies socials. Es reclamen reformes educatives sistèmiques i es destaca la importància d’una formació del professorat que afavoreixi la identificació i el qüestionament de les ideologies dominants. Adoptant una pedagogia crítica orientada a la justícia social, els educadors poden ajudar l’alumnat no només a comprendre, sinó també a transformar les seves realitats socials, i promoure un entorn educatiu equitatiu i democràtic.",
+        "keywords": [
+          "pedagogia crítica",
+          "pràctiques discursives",
+          "discurs hegemònic"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "Este artículo explora el papel de las prácticas discursivas y los obstáculos epistemológicos en la configuración del conocimiento educativo y las dinámicas de poder en las escuelas. A partir de la pedagogía crítica y las aportaciones de McLaren, Foucault, Gramsci y Bachelard, examina cómo las escuelas son espacios donde se reproducen o se resisten los discursos hegemónicos. Los discursos, entendidos como prácticas sociales integradas que incluyen lenguaje, acciones, creencias y valores, influyen profundamente en la construcción de las representaciones sociales del mundo del alumnado. El artículo destaca la necesidad de que los educadores cuestionen las teorías curriculares tradicionales que priorizan un conocimiento técnico a menudo presentado como neutral, pero que oculta relaciones de poder subyacentes. Mediante el análisis de los obstáculos epistemológicos de Bachelard, como la simplificación, la generalización y la despersonalización, el artículo aborda cómo estas barreras dificultan que el alumnado se aproxime críticamente a fenómenos sociales complejos. Se propone la multiperspectiva como enfoque educativo clave para fomentar el pensamiento crítico y capacitar al alumnado para cuestionar las injusticias sociales. Se reclaman reformas educativas sistémicas y se destaca la importancia de una formación del profesorado que favorezca la identificación y el cuestionamiento de las ideologías dominantes. Adoptando una pedagogía crítica orientada a la justicia social, los educadores pueden ayudar al alumnado no solo a comprender, sino también a transformar sus realidades sociales, y promover un entorno educativo equitativo y democrático.",
+        "keywords": [
+          "pedagogía crítica",
+          "prácticas discursivas",
+          "discurso hegemónico"
+        ],
+        "original": false
+      },
+      "en": {
+        "abstract": "This article explores the role of discursive practices and epistemological obstacles in shaping educational knowledge and power dynamics within schools. Drawing on critical pedagogy and the works of McLaren, Foucault, Gramsci, and Bachelard, it examines how schools act as sites where hegemonic Discourses are either reproduced or resisted. Discourses, understood as integrated social practices encompassing language, actions, beliefs, and values, deeply influence how students form their social representations of the world. The article highlights the need for educators to challenge traditional curricular theories that prioritize technical knowledge, often presented as neutral, while masking underlying power relations. Through the analysis of Bachelard’s epistemological obstacles, such as simplification, generalization, and depersonalization, the article discusses how these barriers impede students’ ability to critically engage with complex social phenomena. Multiperspectivity is proposed as a key educational approach to foster critical thinking and empower students to challenge social injustices. The discussion calls for systemic educational reforms, emphasizing the importance of teacher training that encourages the identification and questioning of dominant ideologies. By adopting a critical, social justice-oriented pedagogy, educators can help students not only understand but also transform their social realities, promoting an equitable and democratic educational environment.",
+        "keywords": [
+          "critical pedagogy",
+          "discursive practices",
+          "hegemonic discourse"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "Cet article explore le rôle des pratiques discursives et des obstacles épistémologiques dans la construction des savoirs éducatifs et des rapports de pouvoir à l’école. S’appuyant sur la pédagogie critique et les travaux de McLaren, Foucault, Gramsci et Bachelard, il examine comment l’école constitue un lieu de reproduction ou de résistance aux discours hégémoniques. Les discours, entendus comme des pratiques sociales intégrant langage, actions, croyances et valeurs, influencent profondément la construction des représentations sociales du monde par les élèves. L’article souligne la nécessité de remettre en question les théories curriculaires traditionnelles qui privilégient les savoirs techniques, souvent présentés comme neutres, tout en masquant les rapports de pouvoir sous-jacents. À travers l’analyse des obstacles épistémologiques de Bachelard, tels que la simplification, la généralisation et la dépersonnalisation, l’article examine comment ces obstacles entravent l’appréhension critique des phénomènes sociaux complexes par les élèves. La multiperspectivité est proposée comme une approche éducative essentielle pour développer la pensée critique et permettre aux élèves de contester les injustices sociales. La discussion appelle à des réformes éducatives systémiques et souligne l’importance d’une formation des enseignants favorisant l’identification et la remise en cause des idéologies dominantes. En adoptant une pédagogie critique tournée vers la justice sociale, les enseignants peuvent aider les élèves non seulement à comprendre, mais aussi à transformer leurs réalités sociales, en favorisant un environnement éducatif équitable et démocratique.",
+        "keywords": [
+          "pédagogie critique",
+          "pratiques discursives",
+          "discours hégémonique"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.3389/feduc.2023.1267690": {
+    "slug": "transform-hate-speech-in-education-from-gender-perspectives-conceptions-of-chilean-teachers-through-a-case-study",
+    "doi": "10.3389/feduc.2023.1267690",
+    "title": "Transform hate speech in education from gender perspectives: Conceptions of Chilean teachers through a case study",
+    "titleLang": "en",
+    "authors": "Jesús Marolla-Gajardo, Jordi Castellví-Mata",
+    "venue": "Frontiers in Education",
+    "year": "2023",
+    "volume": "8",
+    "issue": null,
+    "pages": null,
+    "articleNumber": "1267690",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseLabel": "CC BY 4.0",
+    "source": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2023.1267690/full",
+    "kind": "abstract",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "La recerca presentada se situa en la problemàtica dels discursos d’odi presents en la societat i, en particular, de la seva aparició a les escoles. En els darrers anys hem constatat la presència d’un fenomen que no és nou, però que planteja reptes als processos d’ensenyament i aprenentatge del professorat. Concretament, els moviments feministes i els que defensen la diversitat i la dissidència han desencadenat una forta resposta plena de missatges i accions violentes i discriminatòries. Per obtenir algunes respostes davant aquest repte, es va dur a terme un estudi de cas amb sis docents de diverses escoles de Xile. Es van fer entrevistes semiestructurades per explorar, des de les seves perspectives, aspectes com els orígens dels discursos d’odi, les possibilitats i propostes del professorat per crear contrarelats davant l’odi, els efectes dels missatges d’odi des de perspectives de gènere en les pràctiques docents i, finalment, els processos desenvolupats amb l’alumnat. Entre les conclusions principals destaca una irrupció violenta que aprofundeix les desigualtats de gènere, una situació que s’està normalitzant i que preocupa molt el professorat. Els docents expressen que no disposen de les eines ni les competències necessàries per abordar aquests problemes, més enllà de continuar treballant els continguts oficials.",
+        "keywords": [
+          "formació inicial del professorat",
+          "gènere",
+          "discursos d’odi",
+          "desigualtat",
+          "didàctica de les ciències socials"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "La investigación presentada se sitúa en la problemática de los discursos de odio presentes en la sociedad, en particular de su aparición en las escuelas. En los últimos años hemos constatado la presencia de un fenómeno que no es nuevo, pero que plantea retos a los procesos de enseñanza y aprendizaje del profesorado. Concretamente, los movimientos feministas y los que defienden la diversidad y la disidencia han desencadenado una fuerte respuesta repleta de mensajes y acciones violentas y discriminatorias. Para obtener algunas respuestas ante este reto se realizó un estudio de caso con seis docentes de diversas escuelas de Chile. Se realizaron entrevistas semiestructuradas para explorar, desde sus perspectivas, aspectos como los orígenes de los discursos de odio, las posibilidades y propuestas del profesorado para crear contrarrelatos frente al odio, los efectos de los mensajes de odio desde perspectivas de género en las prácticas docentes y, finalmente, los procesos desarrollados con el alumnado. Entre las principales conclusiones destaca una irrupción violenta que profundiza las desigualdades de género, una situación que se está normalizando y preocupa mucho al profesorado. Los docentes expresan que carecen de las herramientas y competencias necesarias para abordar estos problemas, más allá de seguir trabajando los contenidos oficiales.",
+        "keywords": [
+          "formación inicial del profesorado",
+          "género",
+          "discursos de odio",
+          "desigualdad",
+          "didáctica de las ciencias sociales"
+        ],
+        "original": false
+      },
+      "en": {
+        "abstract": "The research presented is positioned under the issue of hate speech prevalent in society, particularly its emergence in schools. In recent years, we have witnessed the presence of a phenomenon that is not new; however, it poses challenges to the teaching and learning processes for educators. Specifically, feminist movements and those advocating for diversity and nonconformity have triggered a strong response filled with violent and discriminatory messages and actions. To obtain some answers to this challenge, a case study was conducted with 6 teachers from various schools in Chile. Semi-structured interviews were carried out to explore, from their perspectives, aspects such as the origins of hate speech, the possibilities and proposals that teachers have for creating counter-narratives against hate, the effects of hate messages from gender perspectives in their teaching practices, and finally, the processes carried out with students. Among the main conclusions, it can be mentioned that there is a violent disruption that deepens gender inequalities, a situation that is becoming normalized and is of great concern for educators. Teachers express that they lack the tools and competencies to address these problems, other than continuing with the treatment of official content.",
+        "keywords": [
+          "initial teacher education",
+          "gender",
+          "hate speech",
+          "inequality",
+          "social studies education"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "La recherche présentée s’inscrit dans la problématique des discours de haine présents dans la société, notamment de leur apparition à l’école. Ces dernières années, nous avons constaté la présence d’un phénomène qui n’est pas nouveau, mais qui représente un défi pour les processus d’enseignement et d’apprentissage. En particulier, les mouvements féministes et ceux qui défendent la diversité et la non-conformité ont suscité une forte réaction faite de messages et d’actes violents et discriminatoires. Pour apporter des éléments de réponse, une étude de cas a été menée auprès de six enseignants de différentes écoles du Chili. Des entretiens semi-directifs ont permis d’explorer, selon leur point de vue, les origines des discours de haine, leurs possibilités et propositions pour créer des contre-récits, les effets des messages haineux abordés sous l’angle du genre sur leurs pratiques pédagogiques et, enfin, les démarches menées avec les élèves. Parmi les principales conclusions figure une irruption de violence qui accentue les inégalités de genre, une situation en voie de normalisation qui préoccupe vivement les enseignants. Ces derniers déclarent manquer d’outils et de compétences pour faire face à ces problèmes, au-delà de la poursuite du traitement des contenus officiels.",
+        "keywords": [
+          "formation initiale des enseignants",
+          "genre",
+          "discours de haine",
+          "inégalité",
+          "didactique des sciences sociales"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.1057/s41599-022-01222-4": {
+    "slug": "future-teachers-confronting-extremism-and-hate-speech",
+    "doi": "10.1057/s41599-022-01222-4",
+    "title": "Future teachers confronting extremism and hate speech",
+    "titleLang": "en",
+    "authors": "Jordi Castellví, Mariona Massip Sabater, Gustavo A. González-Valencia, Antoni Santisteban",
+    "venue": "Humanities and Social Sciences Communications",
+    "year": "2022",
+    "volume": "9",
+    "issue": "1",
+    "pages": null,
+    "articleNumber": "201",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseLabel": "CC BY 4.0",
+    "source": "https://www.nature.com/articles/s41599-022-01222-4?error=cookies_not_supported&code=887aa7d1-4e97-4ef0-ac6d-446f86392439",
+    "kind": "abstract",
+    "topics": true,
+    "localized": {
+      "ca": {
+        "abstract": "Els discursos d’odi s’han convertit en un problema social que cal abordar urgentment. En molts casos, aquests discursos i ideologies arriben a través dels mitjans de comunicació i d’internet, i es traslladen als contextos educatius. Els debats d’aquest tipus s’haurien d’abordar a l’escola i canalitzar-se cap al debat democràtic i la definició d’objectius compartits, mitjançant el desenvolupament de contrarelats i narratives alternatives basades en els drets humans. En aquesta recerca investiguem la capacitat dels futurs docents (n = 114) per identificar els discursos d’odi en línia i com elaboren contrarelats. Els resultats mostren que la majoria són capaços d’identificar els discursos d’odi. Tanmateix, els futurs docents presenten més dificultats per elaborar contrarelats o narratives alternatives complexes que es puguin traslladar a les pràctiques educatives. Concloem que cal redissenyar la formació del professorat si volem que pugui afrontar aquests problemes en la seva futura pràctica educativa.",
+        "keywords": [
+          "discursos d’odi",
+          "extremisme",
+          "formació inicial del professorat",
+          "contrarelats",
+          "drets humans"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "Los discursos de odio se han convertido en un problema social que debe abordarse urgentemente. En muchos casos, estos discursos e ideologías llegan a través de los medios de comunicación e internet y se trasladan a contextos educativos. Los debates de este tipo deben abordarse en la escuela y canalizarse hacia el debate democrático y la definición de objetivos compartidos mediante el desarrollo de contradiscursos y narrativas alternativas basadas en los derechos humanos. En esta investigación analizamos la capacidad de los futuros docentes (n = 114) para identificar discursos de odio en línea y cómo desarrollan contradiscursos. Los resultados muestran que la mayoría es capaz de identificar los discursos de odio. Sin embargo, los futuros docentes presentan más dificultades para elaborar contradiscursos o narrativas alternativas complejas que puedan trasladarse a las prácticas educativas. Concluimos que es necesario rediseñar la formación del profesorado si queremos que pueda afrontar estos problemas en su futura práctica educativa.",
+        "keywords": [
+          "discursos de odio",
+          "extremismo",
+          "formación inicial del profesorado",
+          "contrarrelatos",
+          "derechos humanos"
+        ],
+        "original": false
+      },
+      "en": {
+        "abstract": "Hate speech has become a social problem that needs to be addressed urgently. In many cases, these discourses and ideologies arrive through the media and the internet, and they are transferred to educational contexts. Debates of this type should be addressed at school and should be channelled into a democratic debate, and into the definition of shared objectives through the development of counterspeeches and alternative narratives based on Human Rights. In this research, we investigate the capacity of future teachers (n = 114) to identify online hate speech and how they develop counterspeeches. The results show that the majority are able to identify hate speech. However, future teachers present more difficulties developing counterspeeches or complex alternative narratives, which can be transferred to educational practices. We conclude that teacher training needs to be redesigned if we want them to be able to face these problems in their future educational practice.",
+        "keywords": [
+          "hate speech",
+          "extremism",
+          "initial teacher education",
+          "counter-narratives",
+          "human rights"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "Les discours de haine sont devenus un problème social auquel il faut répondre de toute urgence. Dans de nombreux cas, ces discours et idéologies sont véhiculés par les médias et internet, puis transposés dans les contextes éducatifs. Ces débats devraient être abordés à l’école et orientés vers le débat démocratique et la définition d’objectifs communs, grâce à l’élaboration de contre-discours et de récits alternatifs fondés sur les droits humains. Dans cette recherche, nous étudions la capacité des futurs enseignants (n = 114) à identifier les discours de haine en ligne et la manière dont ils élaborent des contre-discours. Les résultats montrent que la majorité d’entre eux parviennent à identifier les discours de haine. Cependant, ils éprouvent davantage de difficultés à élaborer des contre-discours ou des récits alternatifs complexes susceptibles d’être transposés dans les pratiques éducatives. Nous concluons qu’il est nécessaire de repenser la formation des enseignants pour qu’ils soient capables d’affronter ces problèmes dans leur future pratique éducative.",
+        "keywords": [
+          "discours de haine",
+          "extrémisme",
+          "formation initiale des enseignants",
+          "contre-récits",
+          "droits humains"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.3916/C73-2022-04": {
+    "slug": "futures-education-curriculum-and-educational-practices-in-australia-spain-and-chile",
+    "doi": "10.3916/C73-2022-04",
+    "title": "Futures education: Curriculum and educational practices in Australia, Spain, and Chile",
+    "titleLang": "en",
+    "authors": "Jordi Castellví, Carmen Escribano, Rodrigo Santos, Jesús Marolla",
+    "venue": "Comunicar",
+    "year": "2022",
+    "volume": "30",
+    "issue": "73",
+    "pages": "45–55",
+    "articleNumber": null,
+    "license": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "licenseLabel": "CC BY-NC 3.0",
+    "source": "https://www.revistacomunicar.com/index.php?contenido=detalles&numero=73&articulo=73-2022-04",
+    "kind": "abstract",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "Les imatges del futur de les persones joves estan condicionades pels relats presents en els mitjans de comunicació, les pel·lícules, els llibres i també a l’escola. Els currículums educatius estan formats per una selecció de coneixements que privilegien unes maneres d’entendre el futur per damunt d’altres. Les persones joves sovint imaginen un futur en crisi econòmica, social o climàtica. Tanmateix, també imaginen per a elles mateixes un futur brillant, deslligat del futur que imaginen per a la societat. En aquest article presentem una anàlisi qualitativa dels currículums d’Austràlia, Espanya i Xile, juntament amb entrevistes a docents d’aquests països. Investiguem la presència i l’absència de l’educació per al futur en aquests currículums, el seu grau de desenvolupament i fem una primera anàlisi de la seva influència a les escoles. Per fer-ho, identifiquem quatre dimensions: situar-se en el temps, anticipar, imaginar futurs alternatius i actuar socialment. Els resultats mostren que, mentre el currículum australià inclou explícitament l’educació per al futur, el currículum espanyol i xilè només la inclouen de manera tangencial. A més, el context sociocultural dels centres i la voluntat del professorat són elements que determinen la implementació de l’educació per al futur en el context escolar.",
+        "keywords": [
+          "actuar socialment",
+          "currículum",
+          "educació primària",
+          "educació secundària",
+          "educació per al futur",
+          "pensament crític"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "Diversos estudios nos indican que las imágenes del futuro que tienen los jóvenes están condicionadas por los relatos presentes en los medios de comunicación, las películas, los libros y también en la escuela. Los currículos educativos incluyen una selección de contenidos que privilegian unas formas de entender el futuro por encima de otras. Los jóvenes suelen representar un futuro en crisis económica, social y/o climática. Sin embargo, estos imaginan para sí mismos un futuro brillante, totalmente desligado del futuro de la sociedad. En este artículo presentamos un análisis cualitativo de carácter descriptivo e interpretativo de los currículos de Australia, España y Chile, junto con entrevistas a docentes de estos países, para estudiar la presencia y ausencia de la educación para el futuro en sus planes de estudios, así como su grado de desarrollo, y hacer un primer análisis de la influencia de la educación para el futuro en las escuelas. Para ello identificamos cuatro dimensiones: situar en el tiempo, anticipar, imaginar futuros alternativos y actuar socialmente. Los resultados muestran que, mientras que el currículo australiano incluye de forma explícita la educación para el futuro, el currículo español y chileno la incluyen solo de forma tangencial. Además, el contexto sociocultural del centro y la voluntad del profesorado son elementos que determinan el desarrollo de la educación para el futuro en la escuela.",
+        "keywords": [
+          "Actuar socialmente",
+          "currículo",
+          "educación primaria",
+          "educación secundaria",
+          "educación futura",
+          "pensamiento crítico"
+        ],
+        "original": true
+      },
+      "en": {
+        "abstract": "The images of the future among young people have been conditioned by the stories present in the media, films, books, and also in school. Educational curriculums are made up of a selection of knowledge that privileges some ways of understanding the future over others. Young people often imagine a future that is in economic, social, and/or climate crisis. However, they also imagine a bright future for themselves, detached from the future they imagine for society. In this article, we present a qualitative analysis of the curriculums of Australia, Spain, and Chile, together with interviews with teachers from these countries. We investigate the presence and absence of futures education in these curriculums, their degree of development regarding futures education, and make a first analysis of the influence of futures education in schools. To do this we identify four dimensions: situate in time, anticipate, imagine alternative futures, and social action. The results show that, while the Australian curriculum explicitly includes education for the future, the Spanish and Chilean curriculum include it only tangentially. In addition, the socio-cultural context of schools and the will of the teaching staff are elements that determine the implementation of futures education in the school context.",
+        "keywords": [
+          "Acting socially",
+          "curriculum",
+          "primary education",
+          "secondary education",
+          "futures education",
+          "critical thinking"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "Les représentations de l’avenir chez les jeunes sont influencées par les récits présents dans les médias, les films, les livres et aussi à l’école. Les programmes scolaires reposent sur une sélection de connaissances qui privilégie certaines manières de comprendre l’avenir. Les jeunes imaginent souvent un avenir marqué par une crise économique, sociale ou climatique. Toutefois, ils imaginent aussi pour eux-mêmes un avenir radieux, dissocié de celui qu’ils envisagent pour la société. Dans cet article, nous présentons une analyse qualitative des programmes scolaires de l’Australie, de l’Espagne et du Chili, ainsi que des entretiens avec des enseignants de ces pays. Nous étudions la présence ou l’absence de l’éducation au futur dans ces programmes, son degré de développement et procédons à une première analyse de son influence dans les écoles. Pour ce faire, nous identifions quatre dimensions : se situer dans le temps, anticiper, imaginer des futurs alternatifs et agir socialement. Les résultats montrent que, tandis que le programme australien inclut explicitement l’éducation au futur, les programmes espagnol et chilien ne l’incluent que de manière marginale. En outre, le contexte socioculturel des établissements et la volonté des enseignants déterminent la mise en œuvre de l’éducation au futur dans le contexte scolaire.",
+        "keywords": [
+          "agir socialement",
+          "programme scolaire",
+          "enseignement primaire",
+          "enseignement secondaire",
+          "éducation au futur",
+          "pensée critique"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.3390/socsci10030106": {
+    "slug": "chilean-teacher-educators-conceptions-on-the-absence-of-women-and-their-history-in-teacher-training-programmes-a-collective-case-study",
+    "doi": "10.3390/socsci10030106",
+    "title": "Chilean Teacher Educators’ Conceptions on the Absence of Women and Their History in Teacher Training Programmes. A Collective Case Study",
+    "titleLang": "en",
+    "authors": "Jesús Marolla Gajardo, Jordi Castellví Mata, Rodrigo Mendonça dos Santos",
+    "venue": "Social Sciences",
+    "year": "2021",
+    "volume": "10",
+    "issue": "3",
+    "pages": null,
+    "articleNumber": "106",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseLabel": "CC BY 4.0",
+    "source": "https://www.mdpi.com/2076-0760/10/3/106",
+    "kind": "abstract",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "Les escoles han d’adoptar una posició clara que consideri les perspectives i els estudis de gènere tant en la construcció dels seus programes com en els discursos i les pràctiques que es produeixen i reprodueixen en el context escolar. La didàctica de les ciències socials és una àrea clau que permet crear eines de reflexió i fomentar pràctiques de justícia social davant la violència contra les dones. En aquest article ens centrem en algunes reflexions del professorat de didàctica de les ciències socials a Xile. Concretament, analitzem les limitacions que afronten per incloure les dones i les qüestions que les afecten a les seves classes. La metodologia utilitzada és la d’estudis de cas col·lectius, amb un enfocament socioconstructivista i una perspectiva de teoria crítica, que busca comprendre les estructures de significat entorn de la invisibilitat de les dones i la seva història. Entre els resultats destaca la voluntat del professorat d’incloure i transformar les seves pràctiques cap a perspectives que promoguin la inclusió i la justícia social. Tanmateix, afronten diverses limitacions, com una càrrega de treball excessiva, la tradició present en els programes de formació del professorat i la rigidesa de les estructures hegemòniques i patriarcals.",
+        "keywords": [
+          "formació del professorat",
+          "dones",
+          "educació",
+          "concepcions"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "Las escuelas deben adoptar una posición clara que considere las perspectivas y los estudios de género tanto en la construcción de sus programas como en los discursos y prácticas que se producen y reproducen en el contexto escolar. La didáctica de las ciencias sociales es un área clave que permite crear herramientas de reflexión y fomentar prácticas de justicia social frente a la violencia contra las mujeres. En este artículo nos centramos en algunas reflexiones del profesorado de didáctica de las ciencias sociales en Chile. Concretamente, analizamos las limitaciones que afronta para incluir a las mujeres y las cuestiones que las afectan en sus clases. La metodología utilizada es la de estudios de caso colectivos, con un enfoque socioconstructivista y una perspectiva de teoría crítica, que busca comprender las estructuras de significado en torno a la invisibilidad de las mujeres y su historia. Entre los resultados destaca la voluntad del profesorado de incluir y transformar sus prácticas hacia perspectivas que promuevan la inclusión y la justicia social. Sin embargo, afronta diversas limitaciones, como una carga de trabajo excesiva, la tradición presente en los programas de formación del profesorado y la rigidez de las estructuras hegemónicas y patriarcales.",
+        "keywords": [
+          "formación del profesorado",
+          "mujeres",
+          "educación",
+          "concepciones"
+        ],
+        "original": false
+      },
+      "en": {
+        "abstract": "Schools must assume a clear position that considers gender perspectives and studies in their programmes’ construction as well as in discourses and practices produced and reproduced in the school context. Social sciences education is a key area that enables the creation of tools to reflect and foster social justice practices in face of violence against women. In this article, we focus on some reflections of social sciences education professors in Chile. Specifically, we discuss the limitations they face to include women and women issues in their classes. The methodology utilised is Collective Case Studies. The methodology used has a socio-constructivist approach and critical theory perspective, seeking to understand the structures of meaning around the invisibility of women and their history. Among the results, the willingness of professors to include and transform their practices towards perspectives that promote inclusion and social justice stands out. However, they have different limitations, such as excessive workload, the tradition already present in teacher education programmes, and the rigidity of the hegemonic and patriarchal structures.",
+        "keywords": [
+          "teacher training",
+          "women",
+          "education",
+          "conceptions"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "Les écoles doivent adopter une position claire qui intègre les perspectives et les études de genre dans l’élaboration de leurs programmes ainsi que dans les discours et les pratiques produits et reproduits dans le contexte scolaire. L’enseignement des sciences sociales constitue un domaine essentiel pour créer des outils de réflexion et promouvoir des pratiques de justice sociale face aux violences faites aux femmes. Dans cet article, nous nous intéressons aux réflexions d’enseignants universitaires en didactique des sciences sociales au Chili. Plus précisément, nous analysons les obstacles auxquels ils font face pour inclure les femmes et les questions qui les concernent dans leurs cours. La méthodologie repose sur des études de cas collectives, selon une approche socioconstructiviste et dans la perspective de la théorie critique, afin de comprendre les structures de sens entourant l’invisibilité des femmes et de leur histoire. Parmi les résultats ressort la volonté des formateurs d’inclure et de transformer leurs pratiques vers des perspectives favorisant l’inclusion et la justice sociale. Ils rencontrent cependant différentes limites, notamment une charge de travail excessive, les traditions des programmes de formation des enseignants et la rigidité des structures hégémoniques et patriarcales.",
+        "keywords": [
+          "formation des enseignants",
+          "femmes",
+          "éducation",
+          "conceptions"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.5565/rev/jtl3.905": {
+    "slug": "young-people-confronting-the-challenge-of-reading-and-interpreting-a-digital-world",
+    "doi": "10.5565/rev/jtl3.905",
+    "title": "Young people confronting the challenge of reading and interpreting a digital world",
+    "titleLang": "en",
+    "authors": "Jordi Castellví Mata, Breogán Tosar Bacarizo, Antoni Santisteban Fernández",
+    "venue": "Bellaterra Journal of Teaching & Learning Language & Literature",
+    "year": "2021",
+    "volume": "14",
+    "issue": "2",
+    "pages": null,
+    "articleNumber": "e905",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseLabel": "CC BY 4.0",
+    "source": "https://revistes.uab.cat/jtl3/article/view/v14-n2-castellvi-tosar-santisteban",
+    "kind": "abstract",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "L’educació per una ciutadania crítica ha de considerar el context global i digital en què vivim. Els mitjans digitals y els processos globals repercuteixen decisivament en la vida diària de la ciutadania. Tanmateix, els programes d’alfabetització digital rarament van més enllà de l’ensenyament d’habilitats tecnològiques. De manera similar, les aproximacions a la formació del pensament crític se centren en el desenvolupament d’habilitats cognitives, ometent el pes dels valors i les emocions en la presa de decisions de la ciutadania. Aquesta investigació analitza les narracions i reflexions d’estudiants d’educació secundària espanyols sobre dues publicacions a Twitter que presenten informació esbiaixada per promoure actituds no democràtiques. Els resultats mostren que la majoria dels estudiants estan lluny de ser crítics amb la informació que llegeixen a internet, i fàcilment cauen en la defensa de discursos no democràtics.",
+        "keywords": [
+          "Discursos no democràtics",
+          "Literacitat crítica digital",
+          "Pensament crític",
+          "Valors democràtics"
+        ],
+        "original": true
+      },
+      "es": {
+        "abstract": "La educación para una ciudadanía crítica debe considerar el contexto global y digital en el que vivimos. Los medios digitales y los procesos globales repercuten decisivamente en la vida diaria de la ciudadanía. Sin embargo, los programas de alfabetización digital rara vez van más allá de la enseñanza de habilidades tecnológicas. De forma similar, las aproximaciones a la formación del pensamiento crítico se centran en el desarrollo de habilidades cognitivas, omitiendo el peso de los valores y las emociones en la toma de decisiones de la ciudadanía. Esta investigación analiza las narraciones y reflexiones de estudiantes de educación secundaria españoles sobre dos publicaciones en Twitter que presentan información sesgada para promover actitudes no democráticas. Los resultados muestran que la mayoría de los estudiantes están lejos de ser críticos con la información que leen en internet, y fácilmente caen en la defensa de discursos no democráticos.",
+        "keywords": [
+          "Discursos no democráticos",
+          "Literacidad crítica digital",
+          "Pensamiento crítico",
+          "Valores democráticos"
+        ],
+        "original": true
+      },
+      "en": {
+        "abstract": "Critical citizenship education must consider the global and digital context in which we live. Digital media and global processes have a decisive influence on people’s daily lives. However, digital literacy programs rarely go beyond teaching technological skills. Similarly, critical thinking approaches to education focus on developing cognitive skills, omitting the weight of values and emotions in decision making. This research analyses Spanish secondary school students’ narratives and reflections about two publications on Twitter that present biased information to encourage undemocratic attitudes. The results show that most students are far from being critical of the information they read on the internet, and they easily fall into the trap of defending undemocratic discourses.",
+        "keywords": [
+          "Undemocratic discourses",
+          "Critical digital literacy",
+          "Critical thinking",
+          "Democratic values"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "L’éducation critique à la citoyenneté doit tenir compte du contexte mondial et numérique dans lequel nous vivons. Les médias numériques et les processus mondiaux ont une influence décisive sur la vie quotidienne des gens. Cependant, les programmes d’alphabétisation numérique vont rarement au-delà de l’enseignement de compétences technologiques. De même, les approches de pensée critique en matière d’éducation se concentrent sur le développement des compétences cognitives, en omettant le poids des valeurs et des émotions dans la prise de décision. Cette recherche analyse les récits et les réflexions d’élèves du secondaire espagnol sur deux publications sur Twitter qui présentent des informations biaisées pour encourager des attitudes antidémocratiques. Les résultats montrent que la plupart des étudiants sont loin d’être critiques vis-à-vis des informations qu’ils lisent sur Internet, et ils tombent facilement dans le piège de défendre des discours antidémocratiques.",
+        "keywords": [
+          "Discours non démocratiques",
+          "Littératie numérique critique",
+          "Pensée critique",
+          "Valeurs démocratiques"
+        ],
+        "original": true
+      }
+    }
+  },
+  "10.1080/11356405.2020.1741875": {
+    "slug": "la-alfabetizacion-critica-digital-del-futuro-profesorado-en-tiempos-de-twitter",
+    "doi": "10.1080/11356405.2020.1741875",
+    "title": "La alfabetización crítica digital del futuro profesorado en tiempos de Twitter",
+    "titleLang": "es",
+    "authors": "Antoni Santisteban, María-Consuelo Díez-Bedmar, Jordi Castellví",
+    "venue": "Culture & Education",
+    "year": "2020",
+    "volume": "32",
+    "issue": "2",
+    "pages": "185–212",
+    "articleNumber": null,
+    "license": null,
+    "licenseLabel": null,
+    "source": "https://doi.org/10.1080/11356405.2020.1741875",
+    "kind": "summary",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "L’estudi examina com 322 futurs mestres de primària de cinc universitats espanyoles analitzen informació de les xarxes socials sobre problemes controvertits, com les violències masclistes, l’homofòbia i les actituds antidemocràtiques. La investigació identifica dificultats importants per construir discursos crítics a partir de notícies digitals: només una minoria contrasta i avalua la informació de manera reflexiva. Es posa així de manifest la necessitat d’enfortir la literacitat crítica digital en la formació inicial del professorat.",
+        "keywords": [
+          "literacitat crítica digital",
+          "problemes socials rellevants",
+          "xarxes socials",
+          "formació del professorat",
+          "educació superior"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "El estudio examina cómo 322 futuros maestros de primaria de cinco universidades españolas analizan información de las redes sociales sobre problemas controvertidos, como las violencias machistas, la homofobia y las actitudes antidemocráticas. La investigación identifica dificultades importantes para construir discursos críticos a partir de noticias digitales: solo una minoría contrasta y evalúa la información de forma reflexiva. Se pone así de manifiesto la necesidad de reforzar la alfabetización crítica digital en la formación inicial del profesorado.",
+        "keywords": [
+          "alfabetización crítica digital",
+          "problemas sociales relevantes",
+          "redes sociales",
+          "formación del profesorado",
+          "educación superior"
+        ],
+        "original": false
+      },
+      "en": {
+        "abstract": "The study examines how 322 prospective primary teachers from five Spanish universities analyse social media information about controversial issues, including gender-based violence, homophobia and undemocratic attitudes. It identifies substantial difficulties in constructing critical discourses from digital news: only a minority scrutinises and evaluates information reflectively. The research highlights the need to strengthen critical digital literacy in initial teacher education.",
+        "keywords": [
+          "critical digital literacy",
+          "pressing social issues",
+          "social media",
+          "teacher training",
+          "higher education"
+        ],
+        "original": false
+      },
+      "fr": {
+        "abstract": "L’étude examine comment 322 futurs enseignants du primaire de cinq universités espagnoles analysent des informations issues des réseaux sociaux sur des questions controversées, notamment les violences sexistes, l’homophobie et les attitudes antidémocratiques. Elle met en évidence des difficultés importantes à construire des discours critiques à partir de l’actualité numérique : seule une minorité vérifie et évalue les informations de manière réflexive. La recherche souligne la nécessité de renforcer la littératie numérique critique dans la formation initiale des enseignants.",
+        "keywords": [
+          "littératie numérique critique",
+          "questions sociales vives",
+          "réseaux sociaux",
+          "formation des enseignants",
+          "enseignement supérieur"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.3390/su12156034": {
+    "slug": "the-educational-implications-of-populism-emotions-and-digital-hate-speech-a-dialogue-with-scholars-from-canada-chile-spain-the-uk-and-the-us",
+    "doi": "10.3390/su12156034",
+    "title": "The Educational Implications of Populism, Emotions and Digital Hate Speech: A Dialogue with Scholars from Canada, Chile, Spain, the UK, and the US",
+    "titleLang": "en",
+    "authors": "Marta Estellés, Jordi Castellví",
+    "venue": "Sustainability",
+    "year": "2020",
+    "volume": "12",
+    "issue": "15",
+    "pages": null,
+    "articleNumber": "6034",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseLabel": "CC BY 4.0",
+    "source": "https://www.mdpi.com/2071-1050/12/15/6034",
+    "kind": "abstract",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "L’auge recent del populisme autoritari, alimentat per la difusió dels discursos d’odi digitals i la preeminència de les emocions en l’àmbit polític, no ha despertat gaire interès entre els investigadors en educació. En resposta a aquest buit de la literatura, els autors de l’article pretenen oferir una visió general de les implicacions educatives de la darrera onada de populisme autoritari, mitjançant entrevistes a un grup d’experts en educació per a la ciutadania democràtica de diversos països i amb trajectòries diferents. El diàleg resultant de les seves respostes ajuda a avançar en el debat educatiu sobre com les escoles poden afrontar les emocions i els discursos d’odi que motiven el suport als populismes autoritaris.",
+        "keywords": [
+          "populisme",
+          "populisme autoritari",
+          "educació per a la ciutadania democràtica",
+          "emocions",
+          "discursos d’odi digitals"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "El reciente auge del populismo autoritario, alimentado por la difusión de los discursos de odio digitales y la preeminencia de las emociones en el ámbito político, no ha despertado mucho interés entre los investigadores en educación. En respuesta a este vacío en la literatura, los autores del artículo pretenden ofrecer una visión general de las implicaciones educativas de la reciente ola de populismo autoritario mediante entrevistas a un grupo de expertos en educación para la ciudadanía democrática de diversos países y con trayectorias diferentes. El diálogo resultante de sus respuestas ayuda a avanzar en el debate educativo sobre cómo las escuelas pueden afrontar las emociones y los discursos de odio que motivan el apoyo a los populismos autoritarios.",
+        "keywords": [
+          "populismo",
+          "populismo autoritario",
+          "educación para la ciudadanía democrática",
+          "emociones",
+          "discursos de odio digitales"
+        ],
+        "original": false
+      },
+      "en": {
+        "abstract": "The recent rise of authoritarian populism, fueled by the spread of digital hate speech and the preeminence of emotions in the political arena, has not aroused much interest among educational researchers. In response to this gap in the literature, the authors of the present article aim to provide an overview of the educational implications of the recent wave of authoritarian populism by interviewing a group of experts on democratic citizenship education from various countries and backgrounds. The dialogue resulting from their responses helps to move forward the educational debate on how schools can deal with the emotions and hate speech that motivate support for authoritarian populisms.",
+        "keywords": [
+          "populism",
+          "authoritarian populism",
+          "democratic citizenship education",
+          "emotions",
+          "digital hate speech"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "La récente montée du populisme autoritaire, alimentée par la diffusion des discours de haine numériques et la prééminence des émotions dans l’arène politique, a suscité relativement peu d’intérêt chez les chercheurs en éducation. En réponse à cette lacune de la littérature, les auteurs souhaitent proposer un aperçu des implications éducatives de cette vague récente de populisme autoritaire en interrogeant des spécialistes de l’éducation à la citoyenneté démocratique issus de différents pays et milieux. Le dialogue qui ressort de leurs réponses contribue à faire progresser le débat éducatif sur la manière dont les écoles peuvent aborder les émotions et les discours de haine qui motivent le soutien aux populismes autoritaires.",
+        "keywords": [
+          "populisme",
+          "populisme autoritaire",
+          "éducation à la citoyenneté démocratique",
+          "émotions",
+          "discours de haine numériques"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.3390/socsci9080134": {
+    "slug": "pre-service-teachers-critical-digital-literacy-skills-and-attitudes-to-address-social-problems",
+    "doi": "10.3390/socsci9080134",
+    "title": "Pre-Service Teachers’ Critical Digital Literacy Skills and Attitudes to Address Social Problems",
+    "titleLang": "en",
+    "authors": "Jordi Castellví, María-Consuelo Díez-Bedmar, Antoni Santisteban",
+    "venue": "Social Sciences",
+    "year": "2020",
+    "volume": "9",
+    "issue": "8",
+    "pages": null,
+    "articleNumber": "134",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseLabel": "CC BY 4.0",
+    "source": "https://www.mdpi.com/2076-0760/9/8/134",
+    "kind": "abstract",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "L’aparició i l’expansió de les xarxes socials en l’era digital han provocat transformacions socials que tenen un gran impacte en l’àmbit de l’educació. Els programes de formació del professorat afronten el repte de preparar els futurs docents per interpretar críticament els mitjans digitals. Cal que ho aconsegueixin si volem formar una ciutadania ben informada i reflexiva, la qual cosa planteja la pregunta: els futurs docents són pensadors crítics? L’estudi va analitzar la capacitat de construir discursos crítics d’estudiants de tercer i quart curs d’educació primària (n = 322) de cinc universitats espanyoles. Va examinar fins a quin punt eren capaços d’analitzar i discutir informació dels mitjans digitals sobre problemes socials com la pobresa, les crisis econòmiques, la justícia social i els mitjans de comunicació. Els resultats revelen que els futurs docents tenen dificultats per elaborar discursos crítics a partir d’informació d’internet sobre problemes socials. Els que dubten, contrasten, analitzen i raonen són una minoria.",
+        "keywords": [
+          "literacitat crítica digital",
+          "problemes socials",
+          "futurs docents"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "La aparición y expansión de las redes sociales en la era digital han provocado transformaciones sociales que tienen un gran impacto en el ámbito de la educación. Los programas de formación del profesorado afrontan el reto de preparar a los futuros docentes para interpretar críticamente los medios digitales. Deben conseguirlo si queremos formar una ciudadanía bien informada y reflexiva, lo cual plantea la pregunta: ¿son los futuros docentes pensadores críticos? El estudio analizó la capacidad de construir discursos críticos de estudiantes de tercer y cuarto curso de educación primaria (n = 322) de cinco universidades españolas. Examinó hasta qué punto eran capaces de analizar y discutir información de los medios digitales sobre problemas sociales como la pobreza, las crisis económicas, la justicia social y los medios de comunicación. Los resultados revelan que los futuros docentes tienen dificultades para elaborar discursos críticos a partir de información de internet sobre problemas sociales. Quienes dudan, contrastan, analizan y razonan son una minoría.",
+        "keywords": [
+          "literacidad crítica digital",
+          "problemas sociales",
+          "futuros docentes"
+        ],
+        "original": false
+      },
+      "en": {
+        "abstract": "The emergence and expansion of social networks in the digital age has led to social transformations that have a great impact within the field of education. Teacher-training programs face the challenge of preparing future teachers to critically interpret digital media. They must succeed in this if we are to develop citizens who are well informed and reflective, which then raises the question: Are future teachers critical thinkers? This study took third- and fourth-year students of primary education (n = 322) at five Spanish universities and explored their capacity for constructing critical discourses. It examined how well they can analyze and discuss information from digital media on social problems like poverty, economic crises, social justice, and the media. Its findings reveal that future teachers have difficulty in putting together critical discourses based on information from the Internet on social problems. Those who have doubts, compare, analyze, and reason are the minority.",
+        "keywords": [
+          "critical digital literacy",
+          "social problems",
+          "pre-service teachers"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "L’apparition et l’expansion des réseaux sociaux à l’ère numérique ont entraîné des transformations sociales ayant un impact important sur le domaine de l’éducation. Les programmes de formation des enseignants doivent relever le défi de préparer les futurs enseignants à interpréter les médias numériques de manière critique. Il est essentiel qu’ils y parviennent pour former une citoyenneté bien informée et réflexive, ce qui soulève la question suivante : les futurs enseignants sont-ils des penseurs critiques ? L’étude a examiné la capacité d’étudiants de troisième et quatrième année du diplôme d’enseignement primaire (n = 322), issus de cinq universités espagnoles, à construire des discours critiques. Elle a évalué leur aptitude à analyser et à discuter des informations provenant des médias numériques sur des problèmes sociaux tels que la pauvreté, les crises économiques, la justice sociale et les médias. Les résultats montrent que les futurs enseignants éprouvent des difficultés à construire des discours critiques à partir d’informations d’internet sur des problèmes sociaux. Ceux qui doutent, comparent, analysent et raisonnent sont minoritaires.",
+        "keywords": [
+          "littératie numérique critique",
+          "problèmes sociaux",
+          "futurs enseignants"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.6018/pantarei.445831": {
+    "slug": "la-historia-de-las-personas-reflexiones-desde-la-historiografia-y-de-la-didactica-de-las-ciencias-sociales-durante-los-ultimos-25-anos",
+    "doi": "10.6018/pantarei.445831",
+    "title": "La historia de las personas: reflexiones desde la historiografía y de la didáctica de las ciencias sociales durante los últimos 25 años",
+    "titleLang": "es",
+    "authors": "Mariona Massip Sabater, Jordi Castellví Mata, Joan Pagès Blanch",
+    "venue": "Panta Rei. Revista Digital de Ciencia y Didáctica de la Historia",
+    "year": "2020",
+    "volume": "14",
+    "issue": "2",
+    "pages": "167–196",
+    "articleNumber": null,
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "licenseLabel": "CC BY-SA 4.0",
+    "source": "https://revistas.um.es/pantarei/article/view/445831",
+    "kind": "abstract",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "En aquest article es revisa l’evolució de la ciència històrica i de la història escolar al llarg dels darrers 25 anys. Aquesta revisió se centra en els avenços en la recerca i l’ensenyament de la història de les persones; és a dir, aquella que atén la totalitat d’agents socials i històrics, que s’articula a partir de la projecció global de la humanitat i que atén els problemes de les experiències humanes. En primer lloc, es concreta el concepte d’història escolar i s’explica la relació que s’estableix entre la història escolar i la historiografia. En segon lloc, s’analitza l’evolució d’ambdues al llarg d’aquests 25 anys. Finalment, es plantegen reptes de futur. Existeix un desequilibri entre l’evolució del coneixement històric i l’impacte que ha tingut en el currículum escolar. La història escolar continua centrant-se, majoritàriament, en els processos polítics nacionals i reproduint sabers androcèntrics i eurocèntrics en els quals s’exclou la gran majoria de protagonistes.",
+        "keywords": [
+          "historiografia",
+          "ensenyament de la història",
+          "ciències socials",
+          "civisme"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "En este artículo se revisa la evolución de la ciencia histórica y de la historia escolar a lo largo de los últimos 25 años. Esta revisión se centra en los avances en la investigación y la enseñanza de la historia de las personas; es decir, aquella que atiende a la totalidad de agentes sociales e históricos, que se articula a partir de la proyección global de la humanidad y que atiende a los problemas de las experiencias humanas. En primer lugar, se concreta el concepto de historia escolar y se explica la relación que se establece entre la historia escolar y la historiografía. En segundo lugar, se analiza la evolución de ambas a lo largo de estos 25 años. Finalmente, se plantean retos de futuro. Existe un desequilibrio entre la evolución del conocimiento histórico y el impacto que ha tenido en el currículo escolar. La historia escolar sigue centrada, de manera mayoritaria, en los procesos políticos nacionales, y reproduciendo saberes androcéntricos y eurocéntricos en los que se excluyen la gran mayoría de protagonistas.",
+        "keywords": [
+          "historiografía",
+          "enseñanza de la historia",
+          "ciencias sociales",
+          "civismo"
+        ],
+        "original": true
+      },
+      "en": {
+        "abstract": "In this article the evolution of historical science and school history over the past 25 years is reviewed. This review focuses on advances in people's history; that is, a history in which all social and historical agents are recognised, and which is articulated from the global consideration of humanity and human experiences. In the first place, the meaning of school history is specified, along with the relationship between school history and historiography. Secondly, the evolution of both over these 25 years is analysed. Finally, we pose future challenges. There is an imbalance between the evolution of historical knowledge and the impact it has had on the school curriculum and educational practices. School history continues to reproduce androcentric and Eurocentric knowledge based on political processes in which the great majority of protagonists are excluded.",
+        "keywords": [
+          "historiography",
+          "history teaching",
+          "social sciences",
+          "citizenship"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "Cet article revient sur l’évolution de la science historique et de l’histoire scolaire au cours des 25 dernières années. Cette revue se concentre sur les avancées de la recherche et de l’enseignement de l’histoire des personnes, c’est-à-dire une histoire qui prend en compte l’ensemble des acteurs sociaux et historiques, qui s’articule à partir d’une vision globale de l’humanité et qui s’intéresse aux problèmes des expériences humaines. Dans un premier temps, le concept d’histoire scolaire est précisé et la relation entre histoire scolaire et historiographie est expliquée. Dans un deuxième temps, l’évolution des deux domaines au cours de ces 25 années est analysée. Enfin, des défis pour l’avenir sont posés. Il existe un déséquilibre entre l’évolution des connaissances historiques et leur impact sur le programme scolaire. L’histoire scolaire reste majoritairement centrée sur les processus politiques nationaux et reproduit des connaissances androcentriques et eurocentriques qui excluent la grande majorité des protagonistes.",
+        "keywords": [
+          "historiographie",
+          "enseignement de l’histoire",
+          "sciences sociales",
+          "civisme"
+        ],
+        "original": false
+      }
+    }
+  },
+  "10.17398/2531-0968.05.23": {
+    "slug": "emociones-y-pensamiento-critico-en-la-era-digital-un-estudio-con-alumnado-de-formacion-inicial",
+    "doi": "10.17398/2531-0968.05.23",
+    "title": "Emociones y pensamiento crítico en la era digital: un estudio con alumnado de formación inicial",
+    "titleLang": "es",
+    "authors": "Jordi Castellví Mata, Mariona Massip Sabater, Joan Pagès i Blanch",
+    "venue": "REIDICS. Revista de Investigación en Didáctica de las Ciencias Sociales",
+    "year": "2019",
+    "volume": null,
+    "issue": "5",
+    "pages": "23–41",
+    "articleNumber": null,
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "licenseLabel": "CC BY-NC-SA 4.0",
+    "source": "https://doi.org/10.17398/2531-0968.05.23",
+    "kind": "abstract",
+    "topics": false,
+    "localized": {
+      "ca": {
+        "abstract": "Els estudis sobre literacitat crítica comencen a obrir-se camí en la recerca en didàctica de les ciències socials a Espanya. Autors com Tosar i Santisteban (2016), i Ortega i Pagès (2017) coincideixen en la importància de l’enfocament que ofereix la literacitat crítica per a la formació del pensament crític i en la seva rellevància per a l’àrea de didàctica de les ciències socials. Aquesta línia de recerca dona continuïtat als enfocaments centrats en les qüestions socialment vives (Legardez i Simmoneaux, 2006) i els problemes socials rellevants, que ja tenen uns anys de recorregut. A partir del projecte «Enseñar y aprender a interpretar problemas y conflictos contemporáneos ¿Qué aportan las ciencias sociales a la formación de una ciudadanía global crítica?», ens enfrontem a la incidència del factor emocional, que podria condicionar l’ús del pensament crític en determinades situacions i que pren especial rellevància en l’era digital amb l’auge de les notícies falses. Per això ens preguntem: com afecten les emocions a l’alumnat de formació inicial en l’ús del raonament crític quan llegeixen a internet? La mostra utilitzada és alumnat del grau d’educació primària (n = 326) de les universitats Jaume I de Castelló, Florida Universitària de València, Universitat de Jaén, Universitat de Màlaga i Universitat Autònoma de Barcelona. Els resultats mostren que les informacions de la xarxa que posen en tensió els valors de l’alumnat fan aflorar emocions que suspenen el pensament racional i el raonament crític.",
+        "keywords": [
+          "literacitat crítica",
+          "emocions",
+          "formació del professorat",
+          "educació primària",
+          "era digital"
+        ],
+        "original": false
+      },
+      "es": {
+        "abstract": "Los estudios sobre literacidad crítica empiezan a abrirse camino entre la investigación en didáctica de las ciencias sociales en España. Autores como Tosar y Santisteban (2016), y Ortega y Pagès (2017) coinciden en la importancia del enfoque que ofrece la literacidad crítica a la formación del pensamiento crítico, y la relevancia de esta para el área de la didáctica de las ciencias sociales. Esta línea de investigación da continuidad a los enfoques centrados en las cuestiones socialmente vivas (Legardez y Simmoneaux, 2006), y en los problemas sociales relevantes, que ya tienen unos años de recorrido. A partir del proyecto “Enseñar y aprender a interpretar problemas y conflictos contemporáneos ¿Qué aportan las ciencias sociales a la formación de una ciudadanía global crítica?”, nos enfrentamos a la incidencia del factor emocional, que podría condicionar el uso del pensamiento crítico en determinadas situaciones, y que cobra especial relevancia en la era digital con el auge de las fake news. Por ello nos preguntamos: ¿cómo afectan las emociones al alumnado de formación inicial en el uso del razonamiento crítico cuando leen en Internet? La muestra utilizada es alumnado del grado de educación primaria (n=326) de las universidades Jaume I de Castellón, Florida Universitaria de Valencia, Universidad de Jaén, Universidad de Málaga y Universitat Autònoma de Barcelona. Los resultados nos muestran que las informaciones de la red que ponen en tensión los valores del alumnado hacen aflorar emociones que suspenden el pensamiento racional y el razonamiento crítico.",
+        "keywords": [
+          "literacidad crítica",
+          "emociones",
+          "formación del profesorado",
+          "educación primaria",
+          "era digital"
+        ],
+        "original": true
+      },
+      "en": {
+        "abstract": "Studies on critical literacy are starting to get its way in social studies education research in Spain. Authors like Tosar & Santisteban (2016), and Ortega & Pagès (2017) agree on the importance of the approach of critical literacy to critical thinking education. It is also relevant to social studies didactics area, because it continues the research on social studies education based on Questions Socialement Vives (Legardez y Simmoneaux, 2006) and controversial issues, that have already been widely studied. In this context, the project “Enseñar y aprender a interpretar problemas y conflictos contemporáneos ¿Qué aportan las ciencias sociales a la formación de una ciudadanía global crítica?”, faces the impact of the emotion factor, that could condition critical thinking in certain situations, and it is especially relevant in the digital age with the rise of fake news. This brings us the question: How do emotions affect trainee teachers when it comes to use critical thinking when they read information on the Internet? The sample used are trainee teachers (n=326) from several Spanish universities: University Jaume I from Castellón, Florida Universitaria from Valencia, University of Jaén, University of Málaga and Autonomous University of Barcelona. The results reveal that the online information that puts in tension the values of the students unleash emotional responses that suspend rational thought and critical thinking.",
+        "keywords": [
+          "critical literacy",
+          "emotions",
+          "teacher training",
+          "primary education",
+          "digital age"
+        ],
+        "original": true
+      },
+      "fr": {
+        "abstract": "Les études sur la littératie critique commencent à se faire une place dans la recherche en didactique des sciences sociales en Espagne. Des auteurs comme Tosar et Santisteban (2016), et Ortega et Pagès (2017) s’accordent sur l’importance de l’approche de la littératie critique pour former la pensée critique et sur sa pertinence pour la didactique des sciences sociales. Cette ligne de recherche prolonge les approches centrées sur les questions socialement vives (Legardez et Simmoneaux, 2006) et les problèmes sociaux pertinents, qui font l’objet de travaux depuis plusieurs années. À partir du projet « Enseñar y aprender a interpretar problemas y conflictos contemporáneos ¿Qué aportan las ciencias sociales a la formación de una ciudadanía global crítica? », nous examinons l’incidence du facteur émotionnel, qui pourrait conditionner l’usage de la pensée critique dans certaines situations et prend une importance particulière à l’ère numérique avec l’essor des fausses informations. Nous nous demandons donc : comment les émotions affectent-elles l’usage du raisonnement critique chez les futurs enseignants lorsqu’ils lisent sur internet ? L’échantillon utilisé se compose d’étudiants du diplôme d’enseignement primaire (n = 326) des universités Jaume I de Castellón, Florida Universitaria de Valence, de Jaén, de Málaga et de l’Université autonome de Barcelone. Les résultats indiquent que les informations en ligne qui mettent en tension les valeurs des étudiants suscitent des émotions qui suspendent la pensée rationnelle et le raisonnement critique.",
+        "keywords": [
+          "littératie critique",
+          "émotions",
+          "formation des enseignants",
+          "enseignement primaire",
+          "ère numérique"
+        ],
+        "original": false
+      }
+    }
+  }
+}

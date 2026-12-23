@@ -1,3 +1,4 @@
+import { articlePageTranslations, articlePageOriginals } from '../data/articlePages.mjs';
 import { questionarTranslations, questionarReferences } from './questionar.mjs';
 import { relatInvisibleTranslations } from './relatInvisible.mjs';
 import { miradesTranslations } from './miradesEnDisputa.mjs';
@@ -10,6 +11,7 @@ const block = s => s.trim().split('\n').filter(Boolean).map(line => {
   return cells;
 });
 export const catalog = [
+  ...articlePageTranslations,
   ["Ara mateix penso en…","Ahora mismo pienso en…","Currently thinking…","En ce moment, je pense à…"],
   ["Llegeix-ho a Bluesky","Léelo en Bluesky","Read on Bluesky","Lire sur Bluesky"],
   ["Segueix-me a Bluesky","Sígueme en Bluesky","Follow me on Bluesky","Suivez-moi sur Bluesky"],
@@ -562,6 +564,7 @@ Obrir a Spotify ↗|||Abrir en Spotify ↗|||Open on Spotify ↗|||Ouvrir sur Sp
 ];
 
 export const exactOriginals = [
+  ...articlePageOriginals,
   ...questionarReferences,
   'Història de l’altre', 'Israel i Palestina, un conflicte, dues mirades',
   'Red14 IMPULSA','Civic Education in the Digital Age','social sciences','MDPI · SPECIAL ISSUE','IMPULSA',

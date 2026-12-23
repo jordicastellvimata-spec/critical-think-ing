@@ -1,3 +1,4 @@
+import { articlePages, articleText } from '../src/data/articlePages.mjs';
 // SEO editorial metadata for the five indexable pages in four languages.
 export const seoPages = {
   "": {
@@ -91,3 +92,10 @@ export const seoPages = {
     }
   }
 };
+
+for (const article of Object.values(articlePages)) {
+  seoPages['publicacions/'+article.slug+'/'] = Object.fromEntries(['ca','es','en','fr'].map(locale => {
+    const { title, description }=articleText(article,locale);
+    return [locale,{title,description}];
+  }));
+}

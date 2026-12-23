@@ -1,0 +1,65 @@
+---
+import Base from '../../layouts/Base.astro';
+import JournalCover from '../../components/JournalCover.astro';
+import { articlePages, articleText } from '../../data/articlePages.mjs';
+
+export function getStaticPaths() {
+  return Object.values(articlePages).map(article => ({ params: { slug: article.slug }, props: { article } }));
+}
+const { article } = Astro.props;
+const localized = articleText(article, 'ca');
+const description = localized.description;
+---
+<Base title={article.title} active="pubs" description={description}>
+  <section class="page-hero article-hero">
+    <div class="container">
+      <a class="text-link back-link" href="/publicacions/"><span aria-hidden="true">←</span> Torna a les publicacions</a>
+      <div class="eyebrow">Article de recerca</div>
+      <h1 class="page-title" lang={article.titleLang}>{article.title}</h1>
+      <p class="lead">{article.authors}</p>
+      <p class="article-venue"><strong>{article.venue}</strong> · {article.year}</p>
+    </div>
+  </section>
+  <section class="section article-section">
+    <div class="container article-grid">
+      <aside class="article-cover">
+        <JournalCover venue={article.venue} large={true} />
+        <p data-article-field="bibliographic">{localized.bibliographic}</p>
+        <a class="btn" href={'https://doi.org/'+article.doi} target="_blank" rel="noopener noreferrer">Llegeix l’article original <span aria-hidden="true">↗</span></a>
+        <a class="text-link article-doi" href={'https://doi.org/'+article.doi} target="_blank" rel="noopener noreferrer">DOI: {article.doi}</a>
+      </aside>
+      <div class="article-copy">
+        <h2 data-article-field="heading">{localized.heading}</h2>
+        <p class="abstract" data-article-field="abstract">{localized.abstract}</p>
+        <p class="abstract-note" data-article-field="note">{localized.note}</p>
+        {article.originalAbstract && <details class="original-abstract" data-article-original>
+          <summary>Resum original en castellà</summary>
+          <p class="abstract" lang={article.originalLang}>{article.originalAbstract}</p>
+        </details>}
+        <h2 class="keywords-title" data-article-field="keywordsHeading">{localized.keywordsHeading}</h2>
+        <ul class="keywords">{localized.keywords.map((keyword,index) => <li data-article-keyword={index}>{keyword}</li>)}</ul>
+        {article.topics && <p class="abstract-note" data-article-field="topicsNote">{localized.topicsNote}</p>}
+        {article.license && <p class="licence">Llicència de l’article: <a href={article.license} target="_blank" rel="noopener noreferrer">{article.licenseLabel} ↗</a></p>}
+      </div>
+    </div>
+  </section>
+</Base>
+<style>
+.article-hero .back-link{margin-bottom:30px}
+.article-hero .page-title{max-width:1070px;font-size:clamp(35px,4.2vw,60px)}
+.article-venue{color:var(--cyan);font-size:15px;margin:17px 0 0}
+.article-section{padding:65px 0 90px}
+.article-grid{display:grid;grid-template-columns:265px minmax(0,840px);gap:clamp(35px,6vw,90px);align-items:start}
+.article-cover{display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-width:0}
+.article-cover p{margin:0;color:var(--muted);font-size:12px}
+.article-cover .btn{width:100%;gap:12px}
+.article-doi{font-size:11px;overflow-wrap:anywhere;display:block}
+.article-copy h2{font:650 var(--type-subsection)/1.15 'Manrope',sans-serif;letter-spacing:-.05em;margin:0 0 15px}
+.abstract{font-size:17px;line-height:1.75;color:var(--ink);margin:0;max-width:800px}
+.abstract-note,.licence{color:var(--muted);font-size:12px;line-height:1.6;margin:13px 0 0}
+.article-copy .keywords-title{margin:36px 0 15px}
+.keywords{display:flex;flex-wrap:wrap;list-style:none;padding:0;gap:7px;margin:0}
+.keywords li{padding:7px 12px;color:var(--cyan);background:var(--cyan-pale);font-size:12px;font-weight:700}
+.original-abstract{margin-top:20px;border:1px solid var(--line);padding:16px 20px}.original-abstract summary{cursor:pointer;font-size:13px;font-weight:800;color:var(--cyan)}.original-abstract p{margin-top:12px}.original-abstract[hidden]{display:none}.licence{margin-top:32px}.licence a{color:var(--cyan);font-weight:800}
+@media(max-width:760px){.article-hero .back-link{margin-bottom:22px}.article-hero .page-title{font-size:clamp(30px,7vw,46px);overflow-wrap:anywhere}.article-section{padding:40px 0 65px}.article-grid{grid-template-columns:1fr;gap:40px}.article-cover .btn{width:auto}.article-cover{gap:12px}.abstract{font-size:16px}}
+</style>

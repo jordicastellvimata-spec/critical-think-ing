@@ -1,4 +1,5 @@
 ---
+import { articlePageHref } from "../data/articlePages.mjs";
 import Base from '../layouts/Base.astro';
 import JournalCover from '../components/JournalCover.astro';
 import FeaturedBooks from '../components/FeaturedBooks.astro';
@@ -134,7 +135,7 @@ const to=(s='')=>root+'/'+s.replace(/^\//,'');
       <FeaturedBooks />
       <h3 class="articles-section-title">Articles de recerca</h3>
       <div class="paper-list">
-        {publications.slice(0,5).map(p=><a class="paper paper-visual" href={p.url} target="_blank" rel="noopener noreferrer" aria-label={p.title + '. Obrir la publicació'}><span class="year">{p.year}</span><JournalCover venue={p.venue}/><div class="paper-copy"><div class="tag">{p.venue} <span class="pub-type">· {p.indexing.join(' · ')}</span></div><h4>{p.title}</h4><p>{p.authors}</p></div><span class="arrow" aria-hidden="true">↗</span></a>)}
+        {publications.slice(0,5).map(p=><a class="paper paper-visual" href={articlePageHref(p.url)} target={articlePageHref(p.url) === p.url ? "_blank" : undefined} rel={articlePageHref(p.url) === p.url ? "noopener noreferrer" : undefined} aria-label={p.title + '. Obrir la publicació'}><span class="year">{p.year}</span><JournalCover venue={p.venue}/><div class="paper-copy"><div class="tag">{p.venue} <span class="pub-type">· {p.indexing.join(' · ')}</span></div><h4>{p.title}</h4><p>{p.authors}</p></div><span class="arrow" aria-hidden="true">↗</span></a>)}
       </div>
       <details class="publication-disclosure">
         <summary class="publication-disclosure-trigger">
@@ -144,7 +145,7 @@ const to=(s='')=>root+'/'+s.replace(/^\//,'');
           <span class="publication-disclosure-icon" aria-hidden="true">+</span>
         </summary>
         <div class="paper-list publication-extra-list">
-          {publications.slice(5).map(p=><a class="paper paper-visual" href={p.url} target="_blank" rel="noopener noreferrer" aria-label={p.title + '. Obrir la publicació'}><span class="year">{p.year}</span><JournalCover venue={p.venue}/><div class="paper-copy"><div class="tag">{p.venue} <span class="pub-type">· {p.indexing.join(' · ')}</span></div><h4>{p.title}</h4><p>{p.authors}</p></div><span class="arrow" aria-hidden="true">↗</span></a>)}
+          {publications.slice(5).map(p=><a class="paper paper-visual" href={articlePageHref(p.url)} target={articlePageHref(p.url) === p.url ? "_blank" : undefined} rel={articlePageHref(p.url) === p.url ? "noopener noreferrer" : undefined} aria-label={p.title + '. Obrir la publicació'}><span class="year">{p.year}</span><JournalCover venue={p.venue}/><div class="paper-copy"><div class="tag">{p.venue} <span class="pub-type">· {p.indexing.join(' · ')}</span></div><h4>{p.title}</h4><p>{p.authors}</p></div><span class="arrow" aria-hidden="true">↗</span></a>)}
         </div>
       </details>
       <p class="list-foot"><a href={profile.uab} target="_blank" rel="noopener noreferrer">Portal de Recerca de la UAB ↗</a></p>

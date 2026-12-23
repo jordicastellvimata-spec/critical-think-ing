@@ -1,9 +1,9 @@
 ---
 import { journalVisuals } from '../data/journalVisuals';
-const { venue } = Astro.props;
+const { venue, large = false } = Astro.props;
 const visual = journalVisuals[venue] ?? { label: venue, variant: 'blue' };
 ---
-<div class={'journal-cover cover-' + visual.variant} aria-label={visual.note ?? 'Identificador visual de la revista ' + venue}>
+<div class={'journal-cover cover-' + visual.variant + (large ? ' cover-large' : '')} aria-label={visual.note ?? 'Identificador visual de la revista ' + venue}>
   <div class="cover-type" aria-hidden="true">
     <span class="cover-overline">REVISTA CIENTÍFICA</span>
     <span class="cover-name">{visual.label}</span>
@@ -45,4 +45,6 @@ const visual = journalVisuals[venue] ?? { label: venue, variant: 'blue' };
 :global(.paper.paper-visual){grid-template-columns:58px 73px minmax(0,1fr) 28px;align-items:center;gap:22px}
 :global(.paper.paper-visual .paper-copy){min-width:0}
 @media(max-width:760px){.journal-cover{width:53px;height:76px}.cover-name{font-size:9px}.cover-overline{font-size:5px}.cover-type{padding:7px 5px}:global(.paper.paper-visual){grid-template-columns:37px 53px minmax(0,1fr) 16px;gap:9px}}
+.journal-cover.cover-large{width:100%;max-width:265px;height:auto;aspect-ratio:73/96}.journal-cover.cover-large.cover-white{aspect-ratio:2/1}.cover-large .cover-type{padding:24px 18px}.cover-large .cover-name{font-size:30px}.cover-large .cover-overline{font-size:10px}
+@media(max-width:760px){.journal-cover.cover-large{max-width:230px}.cover-large .cover-name{font-size:23px}}
 </style>

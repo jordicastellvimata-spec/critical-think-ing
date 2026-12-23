@@ -1,4 +1,5 @@
 ---
+import { articlePageHref } from "../data/articlePages.mjs";
 import { publications, themes } from '../data/site';
 import { publicationDetails } from '../data/publicationDetails';
 
@@ -58,7 +59,7 @@ const citationData = JSON.stringify(items.map(p => ({
         </div>
         <div class="entry-body">
           <div class="entry-venue">{p.venue} · {p.indexing.join(' · ')}</div>
-          <h3><a href={p.url} target="_blank" rel="noopener noreferrer">{p.title}<span class="sr-only"> (DOI)</span></a></h3>
+          <h3><a href={articlePageHref(p.url)} target={articlePageHref(p.url) === p.url ? "_blank" : undefined} rel={articlePageHref(p.url) === p.url ? "noopener noreferrer" : undefined}>{p.title}{articlePageHref(p.url) === p.url && <span class="sr-only"> (DOI)</span>}</a></h3>
           <p class="entry-authors">{p.authors}</p>
           <div class="entry-topics">
             {p.detail.topics.map(id => <span class="entry-topic">{topics.find(t => t.id === id)?.label || 'Altres'}</span>)}

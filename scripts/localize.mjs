@@ -3,6 +3,7 @@ import path from 'node:path';
 import { parse, serialize } from 'parse5';
 import { catalog, exactOriginals, attributePrefixes } from '../src/i18n/catalog.mjs';
 import { seoPages } from './seo.mjs';
+import { articlePages, articleText } from '../src/data/articlePages.mjs';
 
 const dist = path.resolve('dist');
 const origin = 'https://critical-think.ing';
@@ -93,6 +94,7 @@ function translatedHref(href,locale) {
 const allDocuments = new Map();
 for(const [file,html] of source){
  const route=currentRoute(file);
+ const article=Object.values(articlePages).find(a=>route==='publicacions/'+a.slug+'/');
  for(const locale of locales){
    const doc=parse(html);
    const htmlNode=find(doc,'html');setAttr(htmlNode,'lang',locale);
@@ -107,6 +109,7 @@ for(const [file,html] of source){
    walk(doc,el=>{
      if(el.nodeName==='#text'){
        if(['script','style','textarea'].includes(el.parentNode?.tagName))return;
+       if(article && (attr(el.parentNode,'data-article-field')!==undefined || attr(el.parentNode,'data-article-keyword')!==undefined || attr(el.parentNode,'lang')===article.originalLang))return;
        if(el.parentNode?.tagName==='title' && String(el.value).includes(' | critical-think.ing')){
          const [title]=String(el.value).split(' | critical-think.ing');
          el.value=translate(title,locale)+' | critical-think.ing';return;
@@ -139,6 +142,22 @@ for(const [file,html] of source){
        }
      }
    });
+   if(article){
+     const localized=articleText(article,locale);
+     walk(doc,el=>{
+       if(!el.attrs)return;
+       const field=attr(el,'data-article-field');
+       const keyword=attr(el,'data-article-keyword');
+       if(field!==undefined || keyword!==undefined){
+         const value=field!==undefined?localized[field]:localized.keywords[Number(keyword)];
+         if(typeof value!=='string')throw Error('Missing publication translation: '+article.doi+' '+locale+' '+(field??keyword));
+         el.childNodes=[{nodeName:'#text',value,parentNode:el}];
+       }
+       if(attr(el,'data-article-original')!==undefined){
+         if(localized.originalAbstract)removeAttr(el,'hidden');else setAttr(el,'hidden','');
+       }
+     });
+   }
    // Replace video players, thumbnails and YouTube links only outside Catalan.
    if(locale!=='ca') {
      walk(doc,el=>{
