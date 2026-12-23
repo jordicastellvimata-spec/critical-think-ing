@@ -32,7 +32,7 @@ export const featuredBooks = [
     secondaryLabel: 'Descarregar en accés obert',
     isbn: '978-84-19690-20-3',
     coverVariant: 'methods',
-    coverUrl: 'https://octaedro.com/wp-content/uploads/2023/06/09556-1-600x920.jpg',
+    coverUrl: 'images/como-investigar-didactica-ccss-cover.jpg',
   },
   {
     year: '2024',
