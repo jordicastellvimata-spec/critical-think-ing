@@ -252,6 +252,36 @@ for(const file of pages){
     }
   }
 }
+// CCD-EP: the official site link and embedded project video must be present in both
+// project sections, with translated labels, in every published language.
+const ccdLabels = {
+  ca: ['Web oficial del projecte','Vídeo de presentació del projecte','Veure el vídeo al web del projecte'],
+  es: ['Web oficial del proyecto','Vídeo de presentación del proyecto','Ver el vídeo en la web del proyecto'],
+  en: ['Official project website','Project introduction video','Watch the video on the project website'],
+  fr: ['Site officiel du projet','Vidéo de présentation du projet','Voir la vidéo sur le site du projet']
+};
+for(const locale of locales) {
+  for(const page of ['', 'projectes/']) {
+    const route=localizedRoute(page,locale);
+    const media=[];
+    if(allDocuments.has(route)) walk(allDocuments.get(route),node=>{
+      if((attr(node,'class')||'').split(/\s+/).includes('ccd-project-media'))media.push(node);
+    });
+    if(media.length!==1){errors.push(route+' → falta el bloc de vídeo CCD-EP');continue;}
+    const nodes=[];
+    walk(media[0],node=>nodes.push(node));
+    const labelOf=node=>norm((node?.childNodes||[]).filter(n=>n.nodeName==='#text').map(n=>n.value).join(' '));
+    const link=nodes.find(node=>node.tagName==='a'&&attr(node,'href')==='https://social-sciences.education/');
+    const video=nodes.find(node=>node.tagName==='video');
+    const fallback=nodes.find(node=>node.tagName==='a'&&attr(node,'href')==='https://social-sciences.education/#video-presentacion');
+    if(!link||labelOf(link)!==ccdLabels[locale][0])errors.push(route+' → enllaç CCD-EP absent o sense traduir');
+    if(!video||attr(video,'aria-label')!==ccdLabels[locale][1]||attr(video,'controls')===undefined||attr(video,'playsinline')===undefined||
+       !video.childNodes?.some(node=>node.tagName==='source'&&attr(node,'src')==='https://social-sciences.education/ccd-ep-presentacion.mp4'&&attr(node,'type')==='video/mp4'))
+      errors.push(route+' → vídeo CCD-EP absent o incorrecte');
+    if(!fallback||labelOf(fallback)!==ccdLabels[locale][2])errors.push(route+' → alternativa del vídeo CCD-EP absent o sense traduir');
+  }
+}
+
 // Regression checks: all four localizations must include correctly translated lab resources.
 const labTexts = {
   ca: ['Explora les set activitats','Una plaça, quatre mirades.','Per seguir exercitant el pensament crític','Els avisos no parlaven només de soroll','La retirada de sis bancs afecta persones sense llar que no han estat escoltades','Explora el llibre de GREDICS','Un recurs meravellós per treballar la multiperspectiva','Llegir el llibre complet (PDF)'],

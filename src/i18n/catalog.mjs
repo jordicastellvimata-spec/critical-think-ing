@@ -18,6 +18,9 @@ export const catalog = [
   ...questionarTranslations,
   ...relatInvisibleTranslations,
   ...miradesTranslations,
+  ["Vídeo de presentació del projecte","Vídeo de presentación del proyecto","Project introduction video","Vidéo de présentation du projet"],
+  ["Web oficial del projecte","Web oficial del proyecto","Official project website","Site officiel du projet"],
+  ["Veure el vídeo al web del projecte","Ver el vídeo en la web del proyecto","Watch the video on the project website","Voir la vidéo sur le site du projet"],
   ...block(String.raw`
 Descobreix quatre idees: passa per les paraules o toca-les|||Descubre cuatro ideas: pasa el cursor por las palabras o tócalas|||Discover four ideas: hover over the words or tap them|||Découvrez quatre idées : survolez les mots ou touchez-les
 Descarrega el CV resumit (PDF) ↓|||Descargar CV resumido (PDF) ↓|||Download short academic CV (PDF) ↓|||Télécharger le CV académique résumé (PDF) ↓
