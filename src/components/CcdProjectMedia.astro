@@ -1,0 +1,21 @@
+---
+const projectUrl = 'https://social-sciences.education/';
+const videoUrl = new URL('ccd-ep-presentacion.mp4', projectUrl).href;
+---
+<div class="ccd-project-media">
+  <div class="media-header">
+    <strong>Vídeo de presentació del projecte</strong>
+    <a href={projectUrl} target="_blank" rel="noopener noreferrer">Web oficial del projecte</a>
+  </div>
+  <video controls playsinline preload="metadata" width="1280" height="720" aria-label="Vídeo de presentació del projecte">
+    <source src={videoUrl} type="video/mp4" />
+    <a href={projectUrl + '#video-presentacion'}>Veure el vídeo al web del projecte</a>
+  </video>
+</div>
+<style>
+  .ccd-project-media{min-width:0;width:100%}
+  .media-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 16px;margin-bottom:12px;font-size:14px;line-height:1.55}
+  .media-header strong{font-weight:750}
+  .media-header a{color:inherit;text-decoration:underline;text-underline-offset:4px;font-weight:800}
+  video{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;background:#101719;border-radius:4px}
+</style>
